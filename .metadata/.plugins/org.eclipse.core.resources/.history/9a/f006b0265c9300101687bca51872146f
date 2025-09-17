@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="ASCII"?>
+<core:IFMLModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://www.omg.org/spec/20130218/core" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" id="_yAnoMJNOEfCvdeAx6k2ZUw">
+  <domainModel id="_yAnoMZNOEfCvdeAx6k2ZUw">
+    <domainElements xsi:type="core:UMLDomainConcept" id="_yAuV4JNOEfCvdeAx6k2ZUw" name="AccountImpl">
+      <classifier xsi:type="uml:Class" href="../BankAccount-UML-DOP-Diagram/BankAccount-UML-DOP-Diagram.uml#_-dQPQIieEfCr5sd72gMv1Q"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_yAu88JNOEfCvdeAx6k2ZUw" name="id_account">
+      <structuralFeature xsi:type="uml:Property" href="../BankAccount-UML-DOP-Diagram/BankAccount-UML-DOP-Diagram.uml#_odpu8IifEfCr5sd72gMv1Q"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_yAu88ZNOEfCvdeAx6k2ZUw" name="balance">
+      <structuralFeature xsi:type="uml:Property" href="../BankAccount-UML-DOP-Diagram/BankAccount-UML-DOP-Diagram.uml#_vQwacIifEfCr5sd72gMv1Q"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_yAu88pNOEfCvdeAx6k2ZUw">
+      <structuralFeature xsi:type="uml:Property" href="../BankAccount-UML-DOP-Diagram/BankAccount-UML-DOP-Diagram.uml#_j89gEIihEfCr5sd72gMv1Q"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLBehavioralFeature" id="_yAu885NOEfCvdeAx6k2ZUw" name="update">
+      <behavioralFeature xsi:type="uml:Operation" href="../BankAccount-UML-DOP-Diagram/BankAccount-UML-DOP-Diagram.uml#_i0HTkIifEfCr5sd72gMv1Q"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_yAu89JNOEfCvdeAx6k2ZUw" name="BankImpl">
+      <classifier xsi:type="uml:Class" href="../BankAccount-UML-DOP-Diagram/BankAccount-UML-DOP-Diagram.uml#_Q_aQ8IihEfCr5sd72gMv1Q"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_yAu89ZNOEfCvdeAx6k2ZUw" name="id">
+      <structuralFeature xsi:type="uml:Property" href="../BankAccount-UML-DOP-Diagram/BankAccount-UML-DOP-Diagram.uml#_Uj1Z8IihEfCr5sd72gMv1Q"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_yAu89pNOEfCvdeAx6k2ZUw" name="name">
+      <structuralFeature xsi:type="uml:Property" href="../BankAccount-UML-DOP-Diagram/BankAccount-UML-DOP-Diagram.uml#_avoN0IihEfCr5sd72gMv1Q"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_yAu895NOEfCvdeAx6k2ZUw" name="AccountImpl">
+      <classifier xsi:type="uml:Class" href="../BankAccount-UML-DOP-Diagram/BankAccount-UML-DOP-Diagram.uml#_MxdNUIiiEfCr5sd72gMv1Q"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_yAu8-JNOEfCvdeAx6k2ZUw" name="overdraftLimit">
+      <structuralFeature xsi:type="uml:Property" href="../BankAccount-UML-DOP-Diagram/BankAccount-UML-DOP-Diagram.uml#_V0i-cIiiEfCr5sd72gMv1Q"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_yAu8-ZNOEfCvdeAx6k2ZUw">
+      <structuralFeature xsi:type="uml:Property" href="../BankAccount-UML-DOP-Diagram/BankAccount-UML-DOP-Diagram.uml#_frBUUoiiEfCr5sd72gMv1Q"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_yAu8-pNOEfCvdeAx6k2ZUw">
+      <structuralFeature xsi:type="uml:Property" href="../BankAccount-UML-DOP-Diagram/BankAccount-UML-DOP-Diagram.uml#_j8-uMYihEfCr5sd72gMv1Q"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_yAu8-5NOEfCvdeAx6k2ZUw">
+      <structuralFeature xsi:type="uml:Property" href="../BankAccount-UML-DOP-Diagram/BankAccount-UML-DOP-Diagram.uml#_frB7YoiiEfCr5sd72gMv1Q"/>
+    </domainElements>
+  </domainModel>
+</core:IFMLModel>

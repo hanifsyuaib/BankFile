@@ -1,0 +1,3 @@
+INDEX VERSION 1.134+D:\_Colleger\TahunAjaran24-25\Extra\TugasAkhir\prices-ide-202504-workspace\.metadata\.plugins\org.eclipse.jdt.core
+3294775327.index
+666131167.index

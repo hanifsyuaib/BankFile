@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="ASCII"?>
+<core:IFMLModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://www.omg.org/spec/20130218/core" xmlns:dop-extension="http://amanah.cs.ui.ac.id/ifml/dop" xmlns:ext="http://www.omg.org/spec/20130218/ext" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" id="_yAnoMJNOEfCvdeAx6k2ZUw" name="DepokBank">
+  <interactionFlowModel id="_CmAPoJNbEfCvdeAx6k2ZUw">
+    <interactionFlowModelElements xsi:type="core:ViewContainer" id="_CmEhEJNbEfCvdeAx6k2ZUw" name="Home" isXOR="true">
+      <annotations text="/"/>
+    </interactionFlowModelElements>
+    <interactionFlowModelElements xsi:type="core:ViewContainer" id="_UtojYJNbEfCvdeAx6k2ZUw" name="BankAccount" isXOR="true">
+      <viewElements xsi:type="core:ViewContainer" id="_fJ6VAJNbEfCvdeAx6k2ZUw" name="Table Account Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.2/@viewElementEvents.0/@outInteractionFlows.0 //@interactionFlowModel/@interactionFlowModelElements.1/@actions.0/@actionEvents.0/@outInteractionFlows.0 //@interactionFlowModel/@interactionFlowModelElements.1/@actions.1/@actionEvents.0/@outInteractionFlows.0 //@interactionFlowModel/@interactionFlowModelElements.1/@actions.2/@actionEvents.0/@outInteractionFlows.0">
+        <annotations text="/account"/>
+        <viewElementEvents id="_uuQ24JNfEfCvdeAx6k2ZUw" name="Tambah Account">
+          <outInteractionFlows xsi:type="core:NavigationFlow" id="_1kr8IJNfEfCvdeAx6k2ZUw" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.1"/>
+        </viewElementEvents>
+        <viewElements xsi:type="ext:List" id="_uYLO8JNbEfCvdeAx6k2ZUw" name="Table Account">
+          <viewElementEvents id="_Jlha8JNlEfCvdeAx6k2ZUw" name="Update">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_di5S4JNmEfCvdeAx6k2ZUw" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.2"/>
+          </viewElementEvents>
+          <viewElementEvents id="_dBkVMJNrEfCvdeAx6k2ZUw" name="Delete">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_pDM7EJNrEfCvdeAx6k2ZUw" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.1/@actions.2"/>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="core:DataBinding" id="_6r2nEJNbEfCvdeAx6k2ZUw" name="List Account" uniformResourceIdentifier="call/account/list">
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_L83b4JNcEfCvdeAx6k2ZUw" name="Id Account" featureConcept="//@domainModel/@domainElements.1"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_UyA3oJNcEfCvdeAx6k2ZUw" name="Balance" featureConcept="//@domainModel/@domainElements.2">
+              <annotations text="isCurrency"/>
+            </subViewComponentParts>
+          </viewComponentParts>
+        </viewElements>
+      </viewElements>
+      <viewElements xsi:type="core:ViewContainer" id="_YCf7gJNdEfCvdeAx6k2ZUw" name="Tambah Account Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="/account/tambah"/>
+        <viewElements xsi:type="ext:Form" id="_hz7ZUJNdEfCvdeAx6k2ZUw" name="Tambah Account">
+          <viewElementEvents xsi:type="ext:OnSubmitEvent" id="_AvKtAJNfEfCvdeAx6k2ZUw" name="Kirim">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_P0yoUJNfEfCvdeAx6k2ZUw" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.1/@actions.0"/>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="ext:SimpleField" id="_soehAJNdEfCvdeAx6k2ZUw" name="Id Account">
+            <annotations text="Required"/>
+            <subViewComponentParts xsi:type="ext:IFMLSlot" id="_KDf0kJNeEfCvdeAx6k2ZUw" name="id_account"/>
+            <type xsi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+          </viewComponentParts>
+          <viewComponentParts xsi:type="ext:SimpleField" id="_-1lxsJNdEfCvdeAx6k2ZUw" name="Balance">
+            <annotations text="Required"/>
+            <subViewComponentParts xsi:type="ext:IFMLSlot" id="_cvqYwJNeEfCvdeAx6k2ZUw" name="balance"/>
+            <type xsi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+          </viewComponentParts>
+        </viewElements>
+      </viewElements>
+      <viewElements xsi:type="core:ViewContainer" id="_aQf1YJNjEfCvdeAx6k2ZUw" name="Update Account Balance Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.0/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <viewElements xsi:type="ext:Form" id="_gJeJAJNlEfCvdeAx6k2ZUw" name="Update Account Balance">
+          <viewElementEvents xsi:type="ext:OnSubmitEvent" id="_T_6j8JNqEfCvdeAx6k2ZUw" name="Update">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_kGdJsJNqEfCvdeAx6k2ZUw" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.1/@actions.1"/>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="ext:SimpleField" id="_Q00y4JNoEfCvdeAx6k2ZUw" name="Balance">
+            <subViewComponentParts xsi:type="ext:IFMLSlot" id="_esMyYJNoEfCvdeAx6k2ZUw" name="balance"/>
+            <type xsi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+          </viewComponentParts>
+        </viewElements>
+        <viewElements xsi:type="ext:Details" id="_yoEq8JNoEfCvdeAx6k2ZUw" name="Account Details">
+          <viewComponentParts xsi:type="core:DataBinding" id="_5GaAUJNoEfCvdeAx6k2ZUw" name="Account Details">
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_C6GH8JNpEfCvdeAx6k2ZUw" name="Id Account" featureConcept="//@domainModel/@domainElements.1"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_G_1OQJNpEfCvdeAx6k2ZUw" name="Balance" featureConcept="//@domainModel/@domainElements.2"/>
+          </viewComponentParts>
+        </viewElements>
+      </viewElements>
+      <actions id="_x7hSgJNeEfCvdeAx6k2ZUw" name="Save Account" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.1/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="POST"/>
+        <actionEvents id="_UqTlwJNfEfCvdeAx6k2ZUw">
+          <outInteractionFlows xsi:type="core:NavigationFlow" id="_XpprwJNfEfCvdeAx6k2ZUw" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.0"/>
+        </actionEvents>
+      </actions>
+      <actions id="_Z3c_EJNqEfCvdeAx6k2ZUw" name="Update Balance" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.2/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="PUT"/>
+        <actionEvents id="_hpTx0JNqEfCvdeAx6k2ZUw">
+          <outInteractionFlows xsi:type="core:NavigationFlow" id="_oJQQwJNqEfCvdeAx6k2ZUw" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.0"/>
+        </actionEvents>
+      </actions>
+      <actions id="_kq-9oJNrEfCvdeAx6k2ZUw" name="Delete Account" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.0/@viewElements.0/@viewElementEvents.1/@outInteractionFlows.0">
+        <annotations text="DELETE"/>
+        <actionEvents id="_v_61kJNrEfCvdeAx6k2ZUw">
+          <outInteractionFlows xsi:type="core:NavigationFlow" id="_071V8JNrEfCvdeAx6k2ZUw" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.0"/>
+        </actionEvents>
+      </actions>
+    </interactionFlowModelElements>
+    <interactionFlowModelElements xsi:type="ext:IFMLMenu" id="_iwb6UJNcEfCvdeAx6k2ZUw" name="BankAccount">
+      <annotations text="BankAccount"/>
+      <viewElementEvents id="_shOe8JNcEfCvdeAx6k2ZUw" name="BankAccount">
+        <outInteractionFlows xsi:type="core:NavigationFlow" id="_7mrbIJNcEfCvdeAx6k2ZUw" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.0"/>
+      </viewElementEvents>
+    </interactionFlowModelElements>
+    <interactionFlowModelElements xsi:type="dop-extension:Delta" id="_ExgEkJNgEfCvdeAx6k2ZUw" name="Overdraft" isXOR="true" uses="//@interactionFlowModel/@interactionFlowModelElements.1">
+      <viewElements xsi:type="dop-extension:Delta" id="_ZhY0AJNgEfCvdeAx6k2ZUw" name="Table Overdraft Page" uses="//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.0">
+        <annotations text="/overdraft"/>
+        <viewElements xsi:type="dop-extension:ModifiedList" id="_PpNYgJNhEfCvdeAx6k2ZUw" name="Table Overdraft" modifies="//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.0/@viewElements.0">
+          <viewComponentParts xsi:type="dop-extension:ModifiedDataBinding" id="_rbyHkJNhEfCvdeAx6k2ZUw" name="List Overdraft" modifies="//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.0/@viewElements.0/@viewComponentParts.0">
+            <subViewComponentParts xsi:type="dop-extension:AddedVisualizationAttribute" id="_V9qjsJNiEfCvdeAx6k2ZUw" name="OverdraftLimit" featureConcept="//@domainModel/@domainElements.9">
+              <annotations text="isCurrency"/>
+            </subViewComponentParts>
+          </viewComponentParts>
+        </viewElements>
+      </viewElements>
+    </interactionFlowModelElements>
+  </interactionFlowModel>
+  <domainModel id="_yAnoMZNOEfCvdeAx6k2ZUw">
+    <domainElements xsi:type="core:UMLDomainConcept" id="_yAuV4JNOEfCvdeAx6k2ZUw" name="AccountImpl">
+      <classifier xsi:type="uml:Class" href="../BankAccount-UML-DOP-Diagram/BankAccount-UML-DOP-Diagram.uml#_-dQPQIieEfCr5sd72gMv1Q"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_yAu88JNOEfCvdeAx6k2ZUw" name="id_account">
+      <structuralFeature xsi:type="uml:Property" href="../BankAccount-UML-DOP-Diagram/BankAccount-UML-DOP-Diagram.uml#_odpu8IifEfCr5sd72gMv1Q"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_yAu88ZNOEfCvdeAx6k2ZUw" name="balance">
+      <structuralFeature xsi:type="uml:Property" href="../BankAccount-UML-DOP-Diagram/BankAccount-UML-DOP-Diagram.uml#_vQwacIifEfCr5sd72gMv1Q"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_yAu88pNOEfCvdeAx6k2ZUw">
+      <structuralFeature xsi:type="uml:Property" href="../BankAccount-UML-DOP-Diagram/BankAccount-UML-DOP-Diagram.uml#_j89gEIihEfCr5sd72gMv1Q"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLBehavioralFeature" id="_yAu885NOEfCvdeAx6k2ZUw" name="update">
+      <behavioralFeature xsi:type="uml:Operation" href="../BankAccount-UML-DOP-Diagram/BankAccount-UML-DOP-Diagram.uml#_i0HTkIifEfCr5sd72gMv1Q"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_yAu89JNOEfCvdeAx6k2ZUw" name="BankImpl">
+      <classifier xsi:type="uml:Class" href="../BankAccount-UML-DOP-Diagram/BankAccount-UML-DOP-Diagram.uml#_Q_aQ8IihEfCr5sd72gMv1Q"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_yAu89ZNOEfCvdeAx6k2ZUw" name="id">
+      <structuralFeature xsi:type="uml:Property" href="../BankAccount-UML-DOP-Diagram/BankAccount-UML-DOP-Diagram.uml#_Uj1Z8IihEfCr5sd72gMv1Q"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_yAu89pNOEfCvdeAx6k2ZUw" name="name">
+      <structuralFeature xsi:type="uml:Property" href="../BankAccount-UML-DOP-Diagram/BankAccount-UML-DOP-Diagram.uml#_avoN0IihEfCr5sd72gMv1Q"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_yAu895NOEfCvdeAx6k2ZUw" name="AccountImpl">
+      <classifier xsi:type="uml:Class" href="../BankAccount-UML-DOP-Diagram/BankAccount-UML-DOP-Diagram.uml#_MxdNUIiiEfCr5sd72gMv1Q"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_yAu8-JNOEfCvdeAx6k2ZUw" name="overdraftLimit">
+      <structuralFeature xsi:type="uml:Property" href="../BankAccount-UML-DOP-Diagram/BankAccount-UML-DOP-Diagram.uml#_V0i-cIiiEfCr5sd72gMv1Q"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_yAu8-ZNOEfCvdeAx6k2ZUw">
+      <structuralFeature xsi:type="uml:Property" href="../BankAccount-UML-DOP-Diagram/BankAccount-UML-DOP-Diagram.uml#_frBUUoiiEfCr5sd72gMv1Q"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_yAu8-pNOEfCvdeAx6k2ZUw">
+      <structuralFeature xsi:type="uml:Property" href="../BankAccount-UML-DOP-Diagram/BankAccount-UML-DOP-Diagram.uml#_j8-uMYihEfCr5sd72gMv1Q"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_yAu8-5NOEfCvdeAx6k2ZUw">
+      <structuralFeature xsi:type="uml:Property" href="../BankAccount-UML-DOP-Diagram/BankAccount-UML-DOP-Diagram.uml#_frB7YoiiEfCr5sd72gMv1Q"/>
+    </domainElements>
+  </domainModel>
+</core:IFMLModel>

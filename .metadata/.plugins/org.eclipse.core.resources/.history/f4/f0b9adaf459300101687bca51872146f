@@ -1,0 +1,385 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notation:Diagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/papyrus/infra/gmfdiag/style" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_WDpHMIieEfCr5sd72gMv1Q" type="PapyrusUMLClassDiagram" name="Class Diagram" measurementUnit="Pixel">
+  <children xmi:type="notation:Shape" xmi:id="_fzZKAIieEfCr5sd72gMv1Q" type="Package_Shape">
+    <children xmi:type="notation:DecorationNode" xmi:id="_fzepkIieEfCr5sd72gMv1Q" type="Package_NameLabel"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_fzepkYieEfCr5sd72gMv1Q" type="Package_PackagedElementCompartment">
+      <children xmi:type="notation:Shape" xmi:id="_r1RngIieEfCr5sd72gMv1Q" type="Package_Shape_CN">
+        <children xmi:type="notation:DecorationNode" xmi:id="_r1RngoieEfCr5sd72gMv1Q" type="Package_NameLabel_CN"/>
+        <children xmi:type="notation:BasicCompartment" xmi:id="_r1Rng4ieEfCr5sd72gMv1Q" type="Package_PackagedElementCompartment_CN">
+          <children xmi:type="notation:Shape" xmi:id="_5Ci6EIieEfCr5sd72gMv1Q" type="Interface_Shape_CN">
+            <children xmi:type="notation:DecorationNode" xmi:id="_5CjhIIieEfCr5sd72gMv1Q" type="Interface_NameLabel_CN"/>
+            <children xmi:type="notation:DecorationNode" xmi:id="_5CjhIYieEfCr5sd72gMv1Q" type="Interface_FloatingNameLabel_CN">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_5CjhIoieEfCr5sd72gMv1Q" y="15"/>
+            </children>
+            <children xmi:type="notation:BasicCompartment" xmi:id="_5CjhI4ieEfCr5sd72gMv1Q" type="Interface_AttributeCompartment_CN">
+              <styles xmi:type="notation:TitleStyle" xmi:id="_5CjhJIieEfCr5sd72gMv1Q"/>
+              <styles xmi:type="notation:SortingStyle" xmi:id="_5CjhJYieEfCr5sd72gMv1Q"/>
+              <styles xmi:type="notation:FilteringStyle" xmi:id="_5CjhJoieEfCr5sd72gMv1Q"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_5CjhJ4ieEfCr5sd72gMv1Q"/>
+            </children>
+            <children xmi:type="notation:BasicCompartment" xmi:id="_5CjhKIieEfCr5sd72gMv1Q" type="Interface_OperationCompartment_CN">
+              <styles xmi:type="notation:TitleStyle" xmi:id="_5CjhKYieEfCr5sd72gMv1Q"/>
+              <styles xmi:type="notation:SortingStyle" xmi:id="_5CjhKoieEfCr5sd72gMv1Q"/>
+              <styles xmi:type="notation:FilteringStyle" xmi:id="_5CjhK4ieEfCr5sd72gMv1Q"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_5CjhLIieEfCr5sd72gMv1Q"/>
+            </children>
+            <children xmi:type="notation:BasicCompartment" xmi:id="_5CjhLYieEfCr5sd72gMv1Q" type="Interface_NestedClassifierCompartment_CN">
+              <styles xmi:type="notation:TitleStyle" xmi:id="_5CjhLoieEfCr5sd72gMv1Q"/>
+              <styles xmi:type="notation:SortingStyle" xmi:id="_5CjhL4ieEfCr5sd72gMv1Q"/>
+              <styles xmi:type="notation:FilteringStyle" xmi:id="_5CjhMIieEfCr5sd72gMv1Q"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_5CjhMYieEfCr5sd72gMv1Q"/>
+            </children>
+            <element xmi:type="uml:Interface" href="BankAccount-UML-DOP-Diagram.uml#_5CdagIieEfCr5sd72gMv1Q"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_5Ci6EYieEfCr5sd72gMv1Q" x="14" y="17"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_-dVHwIieEfCr5sd72gMv1Q" type="Class_Shape_CN">
+            <children xmi:type="notation:DecorationNode" xmi:id="_-dVHwoieEfCr5sd72gMv1Q" type="Class_NameLabel_CN"/>
+            <children xmi:type="notation:DecorationNode" xmi:id="_-dVHw4ieEfCr5sd72gMv1Q" type="Class_FloatingNameLabel_CN">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_-dVHxIieEfCr5sd72gMv1Q" y="15"/>
+            </children>
+            <children xmi:type="notation:BasicCompartment" xmi:id="_-dVHxYieEfCr5sd72gMv1Q" type="Class_AttributeCompartment_CN">
+              <children xmi:type="notation:Shape" xmi:id="_odwcoIifEfCr5sd72gMv1Q" type="Property_ClassAttributeLabel">
+                <element xmi:type="uml:Property" href="BankAccount-UML-DOP-Diagram.uml#_odpu8IifEfCr5sd72gMv1Q"/>
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_odwcoYifEfCr5sd72gMv1Q"/>
+              </children>
+              <children xmi:type="notation:Shape" xmi:id="_vQ3IIIifEfCr5sd72gMv1Q" type="Property_ClassAttributeLabel">
+                <element xmi:type="uml:Property" href="BankAccount-UML-DOP-Diagram.uml#_vQwacIifEfCr5sd72gMv1Q"/>
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_vQ3IIYifEfCr5sd72gMv1Q"/>
+              </children>
+              <styles xmi:type="notation:TitleStyle" xmi:id="_-dVHxoieEfCr5sd72gMv1Q"/>
+              <styles xmi:type="notation:SortingStyle" xmi:id="_-dVHx4ieEfCr5sd72gMv1Q"/>
+              <styles xmi:type="notation:FilteringStyle" xmi:id="_-dVHyIieEfCr5sd72gMv1Q"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-dVHyYieEfCr5sd72gMv1Q"/>
+            </children>
+            <children xmi:type="notation:BasicCompartment" xmi:id="_-dVHyoieEfCr5sd72gMv1Q" type="Class_OperationCompartment_CN">
+              <children xmi:type="notation:Shape" xmi:id="_i0SSsIifEfCr5sd72gMv1Q" type="Operation_ClassOperationLabel">
+                <element xmi:type="uml:Operation" href="BankAccount-UML-DOP-Diagram.uml#_i0HTkIifEfCr5sd72gMv1Q"/>
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_i0SSsYifEfCr5sd72gMv1Q"/>
+              </children>
+              <styles xmi:type="notation:TitleStyle" xmi:id="_-dVHy4ieEfCr5sd72gMv1Q"/>
+              <styles xmi:type="notation:SortingStyle" xmi:id="_-dVHzIieEfCr5sd72gMv1Q"/>
+              <styles xmi:type="notation:FilteringStyle" xmi:id="_-dVHzYieEfCr5sd72gMv1Q"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-dVHzoieEfCr5sd72gMv1Q"/>
+            </children>
+            <children xmi:type="notation:BasicCompartment" xmi:id="_-dVu0IieEfCr5sd72gMv1Q" type="Class_NestedClassifierCompartment_CN">
+              <styles xmi:type="notation:TitleStyle" xmi:id="_-dVu0YieEfCr5sd72gMv1Q"/>
+              <styles xmi:type="notation:SortingStyle" xmi:id="_-dVu0oieEfCr5sd72gMv1Q"/>
+              <styles xmi:type="notation:FilteringStyle" xmi:id="_-dVu04ieEfCr5sd72gMv1Q"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-dVu1IieEfCr5sd72gMv1Q"/>
+            </children>
+            <element xmi:type="uml:Class" href="BankAccount-UML-DOP-Diagram.uml#_-dQPQIieEfCr5sd72gMv1Q"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-dVHwYieEfCr5sd72gMv1Q" x="74" y="157" width="301" height="201"/>
+          </children>
+          <styles xmi:type="notation:TitleStyle" xmi:id="_r1RnhIieEfCr5sd72gMv1Q"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_r1RnhYieEfCr5sd72gMv1Q"/>
+        </children>
+        <element xmi:type="uml:Package" href="BankAccount-UML-DOP-Diagram.uml#_r1HPcIieEfCr5sd72gMv1Q"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_r1RngYieEfCr5sd72gMv1Q" x="14" y="-3" width="421" height="441"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_vqMqoIieEfCr5sd72gMv1Q" type="StereotypeComment">
+        <styles xmi:type="notation:TitleStyle" xmi:id="_vqMqoYieEfCr5sd72gMv1Q"/>
+        <styles xmi:type="notation:EObjectValueStyle" xmi:id="_vqMqo4ieEfCr5sd72gMv1Q" name="BASE_ELEMENT">
+          <eObjectValue xmi:type="uml:Package" href="BankAccount-UML-DOP-Diagram.uml#_r1HPcIieEfCr5sd72gMv1Q"/>
+        </styles>
+        <element xsi:nil="true"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_vqMqooieEfCr5sd72gMv1Q" x="294" y="57"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_IdyOIIihEfCr5sd72gMv1Q" type="Package_Shape_CN">
+        <children xmi:type="notation:DecorationNode" xmi:id="_Idy1MIihEfCr5sd72gMv1Q" type="Package_NameLabel_CN"/>
+        <children xmi:type="notation:BasicCompartment" xmi:id="_Idy1MYihEfCr5sd72gMv1Q" type="Package_PackagedElementCompartment_CN">
+          <children xmi:type="notation:Shape" xmi:id="_OhW6IIihEfCr5sd72gMv1Q" type="Interface_Shape_CN">
+            <children xmi:type="notation:DecorationNode" xmi:id="_OhW6IoihEfCr5sd72gMv1Q" type="Interface_NameLabel_CN"/>
+            <children xmi:type="notation:DecorationNode" xmi:id="_OhW6I4ihEfCr5sd72gMv1Q" type="Interface_FloatingNameLabel_CN">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_OhW6JIihEfCr5sd72gMv1Q" y="15"/>
+            </children>
+            <children xmi:type="notation:BasicCompartment" xmi:id="_OhW6JYihEfCr5sd72gMv1Q" type="Interface_AttributeCompartment_CN">
+              <styles xmi:type="notation:TitleStyle" xmi:id="_OhW6JoihEfCr5sd72gMv1Q"/>
+              <styles xmi:type="notation:SortingStyle" xmi:id="_OhW6J4ihEfCr5sd72gMv1Q"/>
+              <styles xmi:type="notation:FilteringStyle" xmi:id="_OhW6KIihEfCr5sd72gMv1Q"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_OhW6KYihEfCr5sd72gMv1Q"/>
+            </children>
+            <children xmi:type="notation:BasicCompartment" xmi:id="_OhW6KoihEfCr5sd72gMv1Q" type="Interface_OperationCompartment_CN">
+              <styles xmi:type="notation:TitleStyle" xmi:id="_OhW6K4ihEfCr5sd72gMv1Q"/>
+              <styles xmi:type="notation:SortingStyle" xmi:id="_OhW6LIihEfCr5sd72gMv1Q"/>
+              <styles xmi:type="notation:FilteringStyle" xmi:id="_OhW6LYihEfCr5sd72gMv1Q"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_OhW6LoihEfCr5sd72gMv1Q"/>
+            </children>
+            <children xmi:type="notation:BasicCompartment" xmi:id="_OhW6L4ihEfCr5sd72gMv1Q" type="Interface_NestedClassifierCompartment_CN">
+              <styles xmi:type="notation:TitleStyle" xmi:id="_OhW6MIihEfCr5sd72gMv1Q"/>
+              <styles xmi:type="notation:SortingStyle" xmi:id="_OhW6MYihEfCr5sd72gMv1Q"/>
+              <styles xmi:type="notation:FilteringStyle" xmi:id="_OhW6MoihEfCr5sd72gMv1Q"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_OhW6M4ihEfCr5sd72gMv1Q"/>
+            </children>
+            <element xmi:type="uml:Interface" href="BankAccount-UML-DOP-Diagram.uml#_OhQzgIihEfCr5sd72gMv1Q"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_OhW6IYihEfCr5sd72gMv1Q" x="21" y="17"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_Q_gXkIihEfCr5sd72gMv1Q" type="Class_Shape_CN">
+            <children xmi:type="notation:DecorationNode" xmi:id="_Q_g-oIihEfCr5sd72gMv1Q" type="Class_NameLabel_CN"/>
+            <children xmi:type="notation:DecorationNode" xmi:id="_Q_g-oYihEfCr5sd72gMv1Q" type="Class_FloatingNameLabel_CN">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_Q_g-ooihEfCr5sd72gMv1Q" y="15"/>
+            </children>
+            <children xmi:type="notation:BasicCompartment" xmi:id="_Q_g-o4ihEfCr5sd72gMv1Q" type="Class_AttributeCompartment_CN">
+              <children xmi:type="notation:Shape" xmi:id="_Uj8HoIihEfCr5sd72gMv1Q" type="Property_ClassAttributeLabel">
+                <element xmi:type="uml:Property" href="BankAccount-UML-DOP-Diagram.uml#_Uj1Z8IihEfCr5sd72gMv1Q"/>
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_Uj8HoYihEfCr5sd72gMv1Q"/>
+              </children>
+              <children xmi:type="notation:Shape" xmi:id="_avx-0IihEfCr5sd72gMv1Q" type="Property_ClassAttributeLabel">
+                <element xmi:type="uml:Property" href="BankAccount-UML-DOP-Diagram.uml#_avoN0IihEfCr5sd72gMv1Q"/>
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_avx-0YihEfCr5sd72gMv1Q"/>
+              </children>
+              <styles xmi:type="notation:TitleStyle" xmi:id="_Q_g-pIihEfCr5sd72gMv1Q"/>
+              <styles xmi:type="notation:SortingStyle" xmi:id="_Q_g-pYihEfCr5sd72gMv1Q"/>
+              <styles xmi:type="notation:FilteringStyle" xmi:id="_Q_g-poihEfCr5sd72gMv1Q"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Q_g-p4ihEfCr5sd72gMv1Q"/>
+            </children>
+            <children xmi:type="notation:BasicCompartment" xmi:id="_Q_g-qIihEfCr5sd72gMv1Q" type="Class_OperationCompartment_CN">
+              <styles xmi:type="notation:TitleStyle" xmi:id="_Q_g-qYihEfCr5sd72gMv1Q"/>
+              <styles xmi:type="notation:SortingStyle" xmi:id="_Q_g-qoihEfCr5sd72gMv1Q"/>
+              <styles xmi:type="notation:FilteringStyle" xmi:id="_Q_g-q4ihEfCr5sd72gMv1Q"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Q_g-rIihEfCr5sd72gMv1Q"/>
+            </children>
+            <children xmi:type="notation:BasicCompartment" xmi:id="_Q_g-rYihEfCr5sd72gMv1Q" type="Class_NestedClassifierCompartment_CN">
+              <styles xmi:type="notation:TitleStyle" xmi:id="_Q_g-roihEfCr5sd72gMv1Q"/>
+              <styles xmi:type="notation:SortingStyle" xmi:id="_Q_g-r4ihEfCr5sd72gMv1Q"/>
+              <styles xmi:type="notation:FilteringStyle" xmi:id="_Q_g-sIihEfCr5sd72gMv1Q"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Q_g-sYihEfCr5sd72gMv1Q"/>
+            </children>
+            <element xmi:type="uml:Class" href="BankAccount-UML-DOP-Diagram.uml#_Q_aQ8IihEfCr5sd72gMv1Q"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Q_gXkYihEfCr5sd72gMv1Q" x="241" y="137" width="280" height="200"/>
+          </children>
+          <styles xmi:type="notation:TitleStyle" xmi:id="_Idy1MoihEfCr5sd72gMv1Q"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Idy1M4ihEfCr5sd72gMv1Q"/>
+        </children>
+        <element xmi:type="uml:Package" href="BankAccount-UML-DOP-Diagram.uml#_IdsHgIihEfCr5sd72gMv1Q"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_IdyOIYihEfCr5sd72gMv1Q" x="507" y="17" width="608" height="420"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_M1cK4oihEfCr5sd72gMv1Q" type="StereotypeComment">
+        <styles xmi:type="notation:TitleStyle" xmi:id="_M1cK44ihEfCr5sd72gMv1Q"/>
+        <styles xmi:type="notation:EObjectValueStyle" xmi:id="_M1cK5YihEfCr5sd72gMv1Q" name="BASE_ELEMENT">
+          <eObjectValue xmi:type="uml:Package" href="BankAccount-UML-DOP-Diagram.uml#_IdsHgIihEfCr5sd72gMv1Q"/>
+        </styles>
+        <element xsi:nil="true"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_M1cK5IihEfCr5sd72gMv1Q" x="707" y="17"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_-VvxsIihEfCr5sd72gMv1Q" type="Package_Shape_CN">
+        <children xmi:type="notation:DecorationNode" xmi:id="_-VvxsoihEfCr5sd72gMv1Q" type="Package_NameLabel_CN"/>
+        <children xmi:type="notation:BasicCompartment" xmi:id="_-Vvxs4ihEfCr5sd72gMv1Q" type="Package_PackagedElementCompartment_CN">
+          <children xmi:type="notation:Shape" xmi:id="_Mxm-UIiiEfCr5sd72gMv1Q" type="Class_Shape_CN">
+            <children xmi:type="notation:DecorationNode" xmi:id="_Mxm-UoiiEfCr5sd72gMv1Q" type="Class_NameLabel_CN"/>
+            <children xmi:type="notation:DecorationNode" xmi:id="_Mxm-U4iiEfCr5sd72gMv1Q" type="Class_FloatingNameLabel_CN">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_Mxm-VIiiEfCr5sd72gMv1Q" y="15"/>
+            </children>
+            <children xmi:type="notation:BasicCompartment" xmi:id="_MxnlYIiiEfCr5sd72gMv1Q" type="Class_AttributeCompartment_CN">
+              <children xmi:type="notation:Shape" xmi:id="_V0ukoIiiEfCr5sd72gMv1Q" type="Property_ClassAttributeLabel">
+                <element xmi:type="uml:Property" href="BankAccount-UML-DOP-Diagram.uml#_V0i-cIiiEfCr5sd72gMv1Q"/>
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_V0ukoYiiEfCr5sd72gMv1Q"/>
+              </children>
+              <styles xmi:type="notation:TitleStyle" xmi:id="_MxnlYYiiEfCr5sd72gMv1Q"/>
+              <styles xmi:type="notation:SortingStyle" xmi:id="_MxnlYoiiEfCr5sd72gMv1Q"/>
+              <styles xmi:type="notation:FilteringStyle" xmi:id="_MxnlY4iiEfCr5sd72gMv1Q"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MxnlZIiiEfCr5sd72gMv1Q"/>
+            </children>
+            <children xmi:type="notation:BasicCompartment" xmi:id="_MxnlZYiiEfCr5sd72gMv1Q" type="Class_OperationCompartment_CN">
+              <styles xmi:type="notation:TitleStyle" xmi:id="_MxnlZoiiEfCr5sd72gMv1Q"/>
+              <styles xmi:type="notation:SortingStyle" xmi:id="_MxnlZ4iiEfCr5sd72gMv1Q"/>
+              <styles xmi:type="notation:FilteringStyle" xmi:id="_MxnlaIiiEfCr5sd72gMv1Q"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MxnlaYiiEfCr5sd72gMv1Q"/>
+            </children>
+            <children xmi:type="notation:BasicCompartment" xmi:id="_MxnlaoiiEfCr5sd72gMv1Q" type="Class_NestedClassifierCompartment_CN">
+              <styles xmi:type="notation:TitleStyle" xmi:id="_Mxnla4iiEfCr5sd72gMv1Q"/>
+              <styles xmi:type="notation:SortingStyle" xmi:id="_MxnlbIiiEfCr5sd72gMv1Q"/>
+              <styles xmi:type="notation:FilteringStyle" xmi:id="_MxnlbYiiEfCr5sd72gMv1Q"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MxnlboiiEfCr5sd72gMv1Q"/>
+            </children>
+            <element xmi:type="uml:Class" href="BankAccount-UML-DOP-Diagram.uml#_MxdNUIiiEfCr5sd72gMv1Q"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Mxm-UYiiEfCr5sd72gMv1Q" x="7" y="57" width="321"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_SOePp4iiEfCr5sd72gMv1Q" type="StereotypeComment">
+            <styles xmi:type="notation:TitleStyle" xmi:id="_SOePqIiiEfCr5sd72gMv1Q"/>
+            <styles xmi:type="notation:EObjectValueStyle" xmi:id="_SOe2sIiiEfCr5sd72gMv1Q" name="BASE_ELEMENT">
+              <eObjectValue xmi:type="uml:Class" href="BankAccount-UML-DOP-Diagram.uml#_MxdNUIiiEfCr5sd72gMv1Q"/>
+            </styles>
+            <element xsi:nil="true"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_SOePqYiiEfCr5sd72gMv1Q" x="234" y="57"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_g6OSYIiiEfCr5sd72gMv1Q" type="StereotypeComment">
+            <styles xmi:type="notation:TitleStyle" xmi:id="_g6OSYYiiEfCr5sd72gMv1Q"/>
+            <styles xmi:type="notation:EObjectValueStyle" xmi:id="_g6OSY4iiEfCr5sd72gMv1Q" name="BASE_ELEMENT">
+              <eObjectValue xmi:type="uml:Association" href="BankAccount-UML-DOP-Diagram.uml#_frAtQIiiEfCr5sd72gMv1Q"/>
+            </styles>
+            <element xsi:nil="true"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_g6OSYoiiEfCr5sd72gMv1Q" x="100" y="100"/>
+          </children>
+          <styles xmi:type="notation:TitleStyle" xmi:id="_-VvxtIihEfCr5sd72gMv1Q"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-VvxtYihEfCr5sd72gMv1Q"/>
+        </children>
+        <element xmi:type="uml:Package" href="BankAccount-UML-DOP-Diagram.uml#_-VmnwIihEfCr5sd72gMv1Q"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-VvxsYihEfCr5sd72gMv1Q" x="54" y="477" width="368" height="316"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_CUmM54iiEfCr5sd72gMv1Q" type="StereotypeComment">
+        <styles xmi:type="notation:TitleStyle" xmi:id="_CUmM6IiiEfCr5sd72gMv1Q"/>
+        <styles xmi:type="notation:EObjectValueStyle" xmi:id="_CUmM6oiiEfCr5sd72gMv1Q" name="BASE_ELEMENT">
+          <eObjectValue xmi:type="uml:Package" href="BankAccount-UML-DOP-Diagram.uml#_-VmnwIihEfCr5sd72gMv1Q"/>
+        </styles>
+        <element xsi:nil="true"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_CUmM6YiiEfCr5sd72gMv1Q" x="207" y="481"/>
+      </children>
+      <styles xmi:type="notation:TitleStyle" xmi:id="_fzepkoieEfCr5sd72gMv1Q"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_fzepk4ieEfCr5sd72gMv1Q"/>
+    </children>
+    <element xmi:type="uml:Package" href="BankAccount-UML-DOP-Diagram.uml#_fzQnIIieEfCr5sd72gMv1Q"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_fzZKAYieEfCr5sd72gMv1Q" x="-140" y="-140" width="1161" height="901"/>
+  </children>
+  <children xmi:type="notation:Shape" xmi:id="_mDJQ0IieEfCr5sd72gMv1Q" type="StereotypeComment">
+    <styles xmi:type="notation:TitleStyle" xmi:id="_mDJQ0YieEfCr5sd72gMv1Q"/>
+    <styles xmi:type="notation:EObjectValueStyle" xmi:id="_mDJ34IieEfCr5sd72gMv1Q" name="BASE_ELEMENT">
+      <eObjectValue xmi:type="uml:Package" href="BankAccount-UML-DOP-Diagram.uml#_fzQnIIieEfCr5sd72gMv1Q"/>
+    </styles>
+    <element xsi:nil="true"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_mDJQ0oieEfCr5sd72gMv1Q" x="500" y="220"/>
+  </children>
+  <styles xmi:type="notation:StringValueStyle" xmi:id="_WDpHMYieEfCr5sd72gMv1Q" name="diagram_compatibility_version" stringValue="1.4.0"/>
+  <styles xmi:type="notation:DiagramStyle" xmi:id="_WDpHMoieEfCr5sd72gMv1Q"/>
+  <styles xmi:type="style:PapyrusDiagramStyle" xmi:id="_WDpHM4ieEfCr5sd72gMv1Q" diagramKindId="org.eclipse.papyrus.uml.diagram.class">
+    <owner xmi:type="uml:Model" href="BankAccount-UML-DOP-Diagram.uml#_WC45QIieEfCr5sd72gMv1Q"/>
+  </styles>
+  <element xmi:type="uml:Model" href="BankAccount-UML-DOP-Diagram.uml#_WC45QIieEfCr5sd72gMv1Q"/>
+  <edges xmi:type="notation:Connector" xmi:id="_mDJ34YieEfCr5sd72gMv1Q" type="StereotypeCommentLink" source="_fzZKAIieEfCr5sd72gMv1Q" target="_mDJQ0IieEfCr5sd72gMv1Q">
+    <styles xmi:type="notation:FontStyle" xmi:id="_mDJ34oieEfCr5sd72gMv1Q"/>
+    <styles xmi:type="notation:EObjectValueStyle" xmi:id="_mDKe8IieEfCr5sd72gMv1Q" name="BASE_ELEMENT">
+      <eObjectValue xmi:type="uml:Package" href="BankAccount-UML-DOP-Diagram.uml#_fzQnIIieEfCr5sd72gMv1Q"/>
+    </styles>
+    <element xsi:nil="true"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_mDJ344ieEfCr5sd72gMv1Q" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_mDJ35IieEfCr5sd72gMv1Q"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_mDJ35YieEfCr5sd72gMv1Q"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_vqMqpIieEfCr5sd72gMv1Q" type="StereotypeCommentLink" source="_r1RngIieEfCr5sd72gMv1Q" target="_vqMqoIieEfCr5sd72gMv1Q">
+    <styles xmi:type="notation:FontStyle" xmi:id="_vqMqpYieEfCr5sd72gMv1Q"/>
+    <styles xmi:type="notation:EObjectValueStyle" xmi:id="_vqMqqYieEfCr5sd72gMv1Q" name="BASE_ELEMENT">
+      <eObjectValue xmi:type="uml:Package" href="BankAccount-UML-DOP-Diagram.uml#_r1HPcIieEfCr5sd72gMv1Q"/>
+    </styles>
+    <element xsi:nil="true"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_vqMqpoieEfCr5sd72gMv1Q" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_vqMqp4ieEfCr5sd72gMv1Q"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_vqMqqIieEfCr5sd72gMv1Q"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_dqFCMIigEfCr5sd72gMv1Q" type="InterfaceRealization_Edge" source="_-dVHwIieEfCr5sd72gMv1Q" target="_5Ci6EIieEfCr5sd72gMv1Q">
+    <children xmi:type="notation:DecorationNode" xmi:id="_dqFpQIigEfCr5sd72gMv1Q" type="InterfaceRealization_StereotypeLabel">
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_hBfC4IigEfCr5sd72gMv1Q" name="IS_UPDATED_POSITION" booleanValue="true"/>
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_dqFpQYigEfCr5sd72gMv1Q" x="-1" y="38"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_dqFpQoigEfCr5sd72gMv1Q" type="InterfaceRealization_NameLabel">
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_hBj7YIigEfCr5sd72gMv1Q" name="IS_UPDATED_POSITION" booleanValue="true"/>
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_dqFpQ4igEfCr5sd72gMv1Q" x="-1" y="58"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_dqFCMYigEfCr5sd72gMv1Q"/>
+    <element xmi:type="uml:InterfaceRealization" href="BankAccount-UML-DOP-Diagram.uml#_dp2_wIigEfCr5sd72gMv1Q"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_dqFCMoigEfCr5sd72gMv1Q" points="[190, 205, -643984, -643984]$[50, 145, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_dqlYgIigEfCr5sd72gMv1Q" id="(0.5980066445182725,0.0)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_dqlYgYigEfCr5sd72gMv1Q" id="(1.0,0.6504065040650406)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_M1cK5oihEfCr5sd72gMv1Q" type="StereotypeCommentLink" source="_IdyOIIihEfCr5sd72gMv1Q" target="_M1cK4oihEfCr5sd72gMv1Q">
+    <styles xmi:type="notation:FontStyle" xmi:id="_M1cK54ihEfCr5sd72gMv1Q"/>
+    <styles xmi:type="notation:EObjectValueStyle" xmi:id="_M1cK64ihEfCr5sd72gMv1Q" name="BASE_ELEMENT">
+      <eObjectValue xmi:type="uml:Package" href="BankAccount-UML-DOP-Diagram.uml#_IdsHgIihEfCr5sd72gMv1Q"/>
+    </styles>
+    <element xsi:nil="true"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_M1cK6IihEfCr5sd72gMv1Q" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_M1cK6YihEfCr5sd72gMv1Q"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_M1cK6oihEfCr5sd72gMv1Q"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_hF5MUIihEfCr5sd72gMv1Q" type="InterfaceRealization_Edge" source="_Q_gXkIihEfCr5sd72gMv1Q" target="_OhW6IIihEfCr5sd72gMv1Q">
+    <children xmi:type="notation:DecorationNode" xmi:id="_hF5MU4ihEfCr5sd72gMv1Q" type="InterfaceRealization_StereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_hF5MVIihEfCr5sd72gMv1Q" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_hF5MVYihEfCr5sd72gMv1Q" type="InterfaceRealization_NameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_hF5MVoihEfCr5sd72gMv1Q" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_hF5MUYihEfCr5sd72gMv1Q"/>
+    <element xmi:type="uml:InterfaceRealization" href="BankAccount-UML-DOP-Diagram.uml#_hFwpcIihEfCr5sd72gMv1Q"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_hF5MUoihEfCr5sd72gMv1Q" points="[670, 150, -643984, -643984]$[510, 70, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_hGOjgIihEfCr5sd72gMv1Q" id="(0.14285714285714285,0.0)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_hGOjgYihEfCr5sd72gMv1Q" id="(1.0,0.3252032520325203)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_j9azEIihEfCr5sd72gMv1Q" type="Association_Edge" source="_-dVHwIieEfCr5sd72gMv1Q" target="_Q_gXkIihEfCr5sd72gMv1Q">
+    <children xmi:type="notation:DecorationNode" xmi:id="_j9azE4ihEfCr5sd72gMv1Q" type="Association_StereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_j9azFIihEfCr5sd72gMv1Q" y="-20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_j9azFYihEfCr5sd72gMv1Q" type="Association_NameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_j9azFoihEfCr5sd72gMv1Q" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_j9azF4ihEfCr5sd72gMv1Q" type="Association_TargetRoleLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_j9azGIihEfCr5sd72gMv1Q" y="-20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_j9azGYihEfCr5sd72gMv1Q" type="Association_SourceRoleLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_j9azGoihEfCr5sd72gMv1Q" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_j9azG4ihEfCr5sd72gMv1Q" type="Association_SourceMultiplicityLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_j9azHIihEfCr5sd72gMv1Q" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_j9azHYihEfCr5sd72gMv1Q" type="Association_TargetMultiplicityLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_j9azHoihEfCr5sd72gMv1Q" y="-20"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_j9azEYihEfCr5sd72gMv1Q"/>
+    <element xmi:type="uml:Association" href="BankAccount-UML-DOP-Diagram.uml#_j56MEIihEfCr5sd72gMv1Q"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_j9azEoihEfCr5sd72gMv1Q" points="[190, 150, -643984, -643984]$[630, 250, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_j-E6YIihEfCr5sd72gMv1Q" id="(0.9966777408637874,0.4975124378109453)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_j-E6YYihEfCr5sd72gMv1Q" id="(0.0,0.5)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_CUmM64iiEfCr5sd72gMv1Q" type="StereotypeCommentLink" source="_-VvxsIihEfCr5sd72gMv1Q" target="_CUmM54iiEfCr5sd72gMv1Q">
+    <styles xmi:type="notation:FontStyle" xmi:id="_CUmM7IiiEfCr5sd72gMv1Q"/>
+    <styles xmi:type="notation:EObjectValueStyle" xmi:id="_CUmz8IiiEfCr5sd72gMv1Q" name="BASE_ELEMENT">
+      <eObjectValue xmi:type="uml:Package" href="BankAccount-UML-DOP-Diagram.uml#_-VmnwIihEfCr5sd72gMv1Q"/>
+    </styles>
+    <element xsi:nil="true"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_CUmM7YiiEfCr5sd72gMv1Q" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_CUmM7oiiEfCr5sd72gMv1Q"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_CUmM74iiEfCr5sd72gMv1Q"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_SOe2sYiiEfCr5sd72gMv1Q" type="StereotypeCommentLink" source="_Mxm-UIiiEfCr5sd72gMv1Q" target="_SOePp4iiEfCr5sd72gMv1Q">
+    <styles xmi:type="notation:FontStyle" xmi:id="_SOe2soiiEfCr5sd72gMv1Q"/>
+    <styles xmi:type="notation:EObjectValueStyle" xmi:id="_SOe2toiiEfCr5sd72gMv1Q" name="BASE_ELEMENT">
+      <eObjectValue xmi:type="uml:Class" href="BankAccount-UML-DOP-Diagram.uml#_MxdNUIiiEfCr5sd72gMv1Q"/>
+    </styles>
+    <element xsi:nil="true"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_SOe2s4iiEfCr5sd72gMv1Q" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_SOe2tIiiEfCr5sd72gMv1Q"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_SOe2tYiiEfCr5sd72gMv1Q"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_frRL8IiiEfCr5sd72gMv1Q" type="Association_Edge" source="_Mxm-UIiiEfCr5sd72gMv1Q" target="_-dVHwIieEfCr5sd72gMv1Q">
+    <children xmi:type="notation:DecorationNode" xmi:id="_frRL84iiEfCr5sd72gMv1Q" type="Association_StereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_frRL9IiiEfCr5sd72gMv1Q" y="-20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_frRL9YiiEfCr5sd72gMv1Q" type="Association_NameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_frRL9oiiEfCr5sd72gMv1Q" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_frRL94iiEfCr5sd72gMv1Q" type="Association_TargetRoleLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_frRL-IiiEfCr5sd72gMv1Q" y="-20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_frRL-YiiEfCr5sd72gMv1Q" type="Association_SourceRoleLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_frRL-oiiEfCr5sd72gMv1Q" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_frRL-4iiEfCr5sd72gMv1Q" type="Association_SourceMultiplicityLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_frRL_IiiEfCr5sd72gMv1Q" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_frRL_YiiEfCr5sd72gMv1Q" type="Association_TargetMultiplicityLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_frRL_oiiEfCr5sd72gMv1Q" y="-20"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_frRL8YiiEfCr5sd72gMv1Q"/>
+    <element xmi:type="uml:Association" href="BankAccount-UML-DOP-Diagram.uml#_frAtQIiiEfCr5sd72gMv1Q"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_frRL8oiiEfCr5sd72gMv1Q" points="[180, 520, -643984, -643984]$[180, 340, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_frvGAIiiEfCr5sd72gMv1Q" id="(0.7694704049844237,0.0)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_frvtEIiiEfCr5sd72gMv1Q" id="(0.7308970099667774,0.9950248756218906)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_g6OSZIiiEfCr5sd72gMv1Q" type="StereotypeCommentLink" source="_frRL8IiiEfCr5sd72gMv1Q" target="_g6OSYIiiEfCr5sd72gMv1Q">
+    <styles xmi:type="notation:FontStyle" xmi:id="_g6OSZYiiEfCr5sd72gMv1Q"/>
+    <styles xmi:type="notation:EObjectValueStyle" xmi:id="_g6OSaYiiEfCr5sd72gMv1Q" name="BASE_ELEMENT">
+      <eObjectValue xmi:type="uml:Association" href="BankAccount-UML-DOP-Diagram.uml#_frAtQIiiEfCr5sd72gMv1Q"/>
+    </styles>
+    <element xsi:nil="true"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_g6OSZoiiEfCr5sd72gMv1Q" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_g6OSZ4iiEfCr5sd72gMv1Q"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_g6OSaIiiEfCr5sd72gMv1Q"/>
+  </edges>
+</notation:Diagram>

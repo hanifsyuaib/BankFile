@@ -1,0 +1,917 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://www.omg.org/spec/20130218/core" xmlns:description="http://www.eclipse.org/sirius/description/1.1.0" xmlns:description_1="http://www.eclipse.org/sirius/diagram/description/1.1.0" xmlns:diagram="http://www.eclipse.org/sirius/diagram/1.1.0" xmlns:ext="http://www.omg.org/spec/20130218/ext" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/sirius/diagram/description/style/1.1.0" xmlns:viewpoint="http://www.eclipse.org/sirius/1.1.0" xsi:schemaLocation="http://www.eclipse.org/sirius/description/1.1.0 http://www.eclipse.org/sirius/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/style/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description/style">
+  <viewpoint:DAnalysis uid="_PGYMYIiZEfCHc6opgsMkoA" selectedViews="_OtzIwIijEfCr5sd72gMv1Q" version="15.2.0.202303281325">
+    <semanticResources>BankAccount.core</semanticResources>
+    <semanticResources>platform:/resource/BankAccount-UML-DOP-Diagram/BankAccount-UML-DOP-Diagram.uml</semanticResources>
+    <semanticResources>pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml</semanticResources>
+    <semanticResources>pathmap://UML_PROFILES/Ecore.profile.uml</semanticResources>
+    <semanticResources>pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml</semanticResources>
+    <semanticResources>pathmap://UML_PROFILES/Standard.profile.uml</semanticResources>
+    <semanticResources>pathmap://UML_METAMODELS/UML.metamodel.uml</semanticResources>
+    <semanticResources>pathmap://UML_METAMODELS/Ecore.metamodel.uml</semanticResources>
+    <semanticResources>pathmap://model/uml-vm-profile/uml-vm-profile.profile.uml</semanticResources>
+    <ownedViews xmi:type="viewpoint:DView" uid="_OtzIwIijEfCr5sd72gMv1Q">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']"/>
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_QryfcIijEfCr5sd72gMv1Q" name="BankAccount" repPath="#_Qre9cIijEfCr5sd72gMv1Q" changeId="1756893703109">
+        <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']"/>
+      </ownedRepresentationDescriptors>
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_wjhqoI4VEfCwZb9ARdrl2w" name="Bank Account" repPath="#_wiX0EI4VEfCwZb9ARdrl2w" changeId="1758060334556">
+        <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']"/>
+        <target xmi:type="core:IFMLModel" href="BankAccount.core#/"/>
+      </ownedRepresentationDescriptors>
+    </ownedViews>
+  </viewpoint:DAnalysis>
+  <diagram:DSemanticDiagram uid="_Qre9cIijEfCr5sd72gMv1Q">
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_Qs3dgIijEfCr5sd72gMv1Q" source="GMF_DIAGRAMS">
+      <data xmi:type="notation:Diagram" xmi:id="_Qs3dgYijEfCr5sd72gMv1Q" type="Sirius" element="_Qre9cIijEfCr5sd72gMv1Q" measurementUnit="Pixel">
+        <children xmi:type="notation:Node" xmi:id="_URs2MIijEfCr5sd72gMv1Q" type="2002" element="_UOUyEIijEfCr5sd72gMv1Q">
+          <children xmi:type="notation:Node" xmi:id="_URuEUIijEfCr5sd72gMv1Q" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_URuEUYijEfCr5sd72gMv1Q" type="7001">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_URuEUoijEfCr5sd72gMv1Q"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_URuEU4ijEfCr5sd72gMv1Q"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_URs2MYijEfCr5sd72gMv1Q" fontName="Segoe UI" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_URs2MoijEfCr5sd72gMv1Q" x="98" y="112" width="300" height="200"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_YiDREIijEfCr5sd72gMv1Q" type="2001" element="_YgiOIIijEfCr5sd72gMv1Q">
+          <children xmi:type="notation:Node" xmi:id="_YiD4IIijEfCr5sd72gMv1Q" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_YiD4IYijEfCr5sd72gMv1Q" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_YiFGQIijEfCr5sd72gMv1Q" type="3013" element="_Ygl4gIijEfCr5sd72gMv1Q">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_YiFGQYijEfCr5sd72gMv1Q" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YiFGQoijEfCr5sd72gMv1Q"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_YiDREYijEfCr5sd72gMv1Q" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YiDREoijEfCr5sd72gMv1Q" x="196" y="21" width="80" height="80"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_c0cTUIijEfCr5sd72gMv1Q" type="2002" element="_cyPT4IijEfCr5sd72gMv1Q">
+          <children xmi:type="notation:Node" xmi:id="_c0cTU4ijEfCr5sd72gMv1Q" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_c0cTVIijEfCr5sd72gMv1Q" type="7001">
+            <children xmi:type="notation:Node" xmi:id="_rAF5sIijEfCr5sd72gMv1Q" type="3008" element="_q9128IijEfCr5sd72gMv1Q">
+              <children xmi:type="notation:Node" xmi:id="_rAGgwIijEfCr5sd72gMv1Q" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="_rAHH0IijEfCr5sd72gMv1Q" type="7002">
+                <children xmi:type="notation:Node" xmi:id="_xky80IijEfCr5sd72gMv1Q" type="3008" element="_xh7PAIijEfCr5sd72gMv1Q">
+                  <children xmi:type="notation:Node" xmi:id="_xkzj4IijEfCr5sd72gMv1Q" type="5005"/>
+                  <children xmi:type="notation:Node" xmi:id="_xkzj4YijEfCr5sd72gMv1Q" type="7002">
+                    <children xmi:type="notation:Node" xmi:id="_-EKnkIijEfCr5sd72gMv1Q" type="3008" element="_9-PlwIijEfCr5sd72gMv1Q">
+                      <children xmi:type="notation:Node" xmi:id="_-ELOooijEfCr5sd72gMv1Q" type="5005"/>
+                      <children xmi:type="notation:Node" xmi:id="_-ELOo4ijEfCr5sd72gMv1Q" type="7002">
+                        <children xmi:type="notation:Node" xmi:id="_cuaHUIikEfCr5sd72gMv1Q" type="3008" element="_cqcNUIikEfCr5sd72gMv1Q">
+                          <children xmi:type="notation:Node" xmi:id="_cuaHU4ikEfCr5sd72gMv1Q" type="5005"/>
+                          <children xmi:type="notation:Node" xmi:id="_cuauYIikEfCr5sd72gMv1Q" type="7002">
+                            <styles xmi:type="notation:SortingStyle" xmi:id="_cuauYYikEfCr5sd72gMv1Q"/>
+                            <styles xmi:type="notation:FilteringStyle" xmi:id="_cuauYoikEfCr5sd72gMv1Q"/>
+                          </children>
+                          <styles xmi:type="notation:ShapeStyle" xmi:id="_cuaHUYikEfCr5sd72gMv1Q" fontName="Segoe UI"/>
+                          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_cuaHUoikEfCr5sd72gMv1Q" x="2" y="22" width="395" height="40"/>
+                        </children>
+                        <children xmi:type="notation:Node" xmi:id="_mkYG4IikEfCr5sd72gMv1Q" type="3008" element="_mg58IYikEfCr5sd72gMv1Q">
+                          <children xmi:type="notation:Node" xmi:id="_mkYt8IikEfCr5sd72gMv1Q" type="5005"/>
+                          <children xmi:type="notation:Node" xmi:id="_mkYt8YikEfCr5sd72gMv1Q" type="7002">
+                            <styles xmi:type="notation:SortingStyle" xmi:id="_mkYt8oikEfCr5sd72gMv1Q"/>
+                            <styles xmi:type="notation:FilteringStyle" xmi:id="_mkYt84ikEfCr5sd72gMv1Q"/>
+                          </children>
+                          <styles xmi:type="notation:ShapeStyle" xmi:id="_mkYG4YikEfCr5sd72gMv1Q" fontName="Segoe UI"/>
+                          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_mkYG4oikEfCr5sd72gMv1Q" x="2" y="64" width="395" height="40"/>
+                        </children>
+                        <styles xmi:type="notation:SortingStyle" xmi:id="_-ELOpIijEfCr5sd72gMv1Q"/>
+                        <styles xmi:type="notation:FilteringStyle" xmi:id="_-ELOpYijEfCr5sd72gMv1Q"/>
+                      </children>
+                      <styles xmi:type="notation:ShapeStyle" xmi:id="_-ELOoIijEfCr5sd72gMv1Q" fontName="Segoe UI" fontHeight="8"/>
+                      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-ELOoYijEfCr5sd72gMv1Q" x="16" y="16" width="416" height="129"/>
+                    </children>
+                    <styles xmi:type="notation:SortingStyle" xmi:id="_xkzj4oijEfCr5sd72gMv1Q"/>
+                    <styles xmi:type="notation:FilteringStyle" xmi:id="_xkzj44ijEfCr5sd72gMv1Q"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_xky80YijEfCr5sd72gMv1Q" fontName="Segoe UI"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_xky80oijEfCr5sd72gMv1Q" x="30" y="13" width="458" height="213"/>
+                </children>
+                <styles xmi:type="notation:SortingStyle" xmi:id="_rAHH0YijEfCr5sd72gMv1Q"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="_rAHH0oijEfCr5sd72gMv1Q"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_Je-PQIiqEfCr5sd72gMv1Q" type="3012" element="_I94UYIiqEfCr5sd72gMv1Q">
+                <children xmi:type="notation:Node" xmi:id="_Je-PQ4iqEfCr5sd72gMv1Q" type="5010">
+                  <layoutConstraint xmi:type="notation:Location" xmi:id="_Je-PRIiqEfCr5sd72gMv1Q" x="27" y="2"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_Je_dYIiqEfCr5sd72gMv1Q" type="3005" element="_I-PgwIiqEfCr5sd72gMv1Q">
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_Je_dYYiqEfCr5sd72gMv1Q" fontName="Segoe UI"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Je_dYoiqEfCr5sd72gMv1Q"/>
+                </children>
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_Je-PQYiqEfCr5sd72gMv1Q" fontName="Segoe UI" fontHeight="8"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Je-PQoiqEfCr5sd72gMv1Q" x="378" y="266" width="26" height="25"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_rAF5sYijEfCr5sd72gMv1Q" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_rAF5soijEfCr5sd72gMv1Q" x="23" y="20" width="514" height="276"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_Bxr60IinEfCr5sd72gMv1Q" type="3008" element="_Bd8fcIinEfCr5sd72gMv1Q">
+              <children xmi:type="notation:Node" xmi:id="_Bxsh4IinEfCr5sd72gMv1Q" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="_Bxsh4YinEfCr5sd72gMv1Q" type="7002">
+                <children xmi:type="notation:Node" xmi:id="_WJsVwIinEfCr5sd72gMv1Q" type="3008" element="_VmRfoIinEfCr5sd72gMv1Q">
+                  <children xmi:type="notation:Node" xmi:id="_WJs80IinEfCr5sd72gMv1Q" type="5005"/>
+                  <children xmi:type="notation:Node" xmi:id="_WJtj4IinEfCr5sd72gMv1Q" type="7002">
+                    <children xmi:type="notation:Node" xmi:id="_gKMKUIinEfCr5sd72gMv1Q" type="3008" element="_fC1gsIinEfCr5sd72gMv1Q">
+                      <children xmi:type="notation:Node" xmi:id="_gKNYcIinEfCr5sd72gMv1Q" type="5005"/>
+                      <children xmi:type="notation:Node" xmi:id="_gKN_gIinEfCr5sd72gMv1Q" type="7002">
+                        <children xmi:type="notation:Node" xmi:id="_fSmlkIioEfCr5sd72gMv1Q" type="3008" element="_e9XVYIioEfCr5sd72gMv1Q">
+                          <children xmi:type="notation:Node" xmi:id="_fSmlk4ioEfCr5sd72gMv1Q" type="5005"/>
+                          <children xmi:type="notation:Node" xmi:id="_fSnMoIioEfCr5sd72gMv1Q" type="7002">
+                            <styles xmi:type="notation:SortingStyle" xmi:id="_fSnMoYioEfCr5sd72gMv1Q"/>
+                            <styles xmi:type="notation:FilteringStyle" xmi:id="_fSnMooioEfCr5sd72gMv1Q"/>
+                          </children>
+                          <styles xmi:type="notation:ShapeStyle" xmi:id="_fSmlkYioEfCr5sd72gMv1Q" fontName="Segoe UI"/>
+                          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_fSmlkoioEfCr5sd72gMv1Q" x="9" y="36" width="423" height="30"/>
+                        </children>
+                        <styles xmi:type="notation:SortingStyle" xmi:id="_gKN_gYinEfCr5sd72gMv1Q"/>
+                        <styles xmi:type="notation:FilteringStyle" xmi:id="_gKN_goinEfCr5sd72gMv1Q"/>
+                      </children>
+                      <styles xmi:type="notation:ShapeStyle" xmi:id="_gKMKUYinEfCr5sd72gMv1Q" fontName="Segoe UI"/>
+                      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_gKMKUoinEfCr5sd72gMv1Q" x="16" y="16" width="451" height="115"/>
+                    </children>
+                    <children xmi:type="notation:Node" xmi:id="_xXb5cIinEfCr5sd72gMv1Q" type="3008" element="_xE7NIIinEfCr5sd72gMv1Q">
+                      <children xmi:type="notation:Node" xmi:id="_xXb5c4inEfCr5sd72gMv1Q" type="5005"/>
+                      <children xmi:type="notation:Node" xmi:id="_xXcggIinEfCr5sd72gMv1Q" type="7002">
+                        <children xmi:type="notation:Node" xmi:id="_terCsIioEfCr5sd72gMv1Q" type="3008" element="_tU5boIioEfCr5sd72gMv1Q">
+                          <children xmi:type="notation:Node" xmi:id="_terpwIioEfCr5sd72gMv1Q" type="5005"/>
+                          <children xmi:type="notation:Node" xmi:id="_terpwYioEfCr5sd72gMv1Q" type="7002">
+                            <styles xmi:type="notation:SortingStyle" xmi:id="_terpwoioEfCr5sd72gMv1Q"/>
+                            <styles xmi:type="notation:FilteringStyle" xmi:id="_terpw4ioEfCr5sd72gMv1Q"/>
+                          </children>
+                          <styles xmi:type="notation:ShapeStyle" xmi:id="_terCsYioEfCr5sd72gMv1Q" fontName="Segoe UI"/>
+                          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_terCsoioEfCr5sd72gMv1Q" x="16" y="36" width="409" height="30"/>
+                        </children>
+                        <styles xmi:type="notation:SortingStyle" xmi:id="_xXcggYinEfCr5sd72gMv1Q"/>
+                        <styles xmi:type="notation:FilteringStyle" xmi:id="_xXcggoinEfCr5sd72gMv1Q"/>
+                      </children>
+                      <styles xmi:type="notation:ShapeStyle" xmi:id="_xXb5cYinEfCr5sd72gMv1Q" fontName="Segoe UI"/>
+                      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_xXb5coinEfCr5sd72gMv1Q" x="23" y="149" width="451" height="101"/>
+                    </children>
+                    <styles xmi:type="notation:SortingStyle" xmi:id="_WJtj4YinEfCr5sd72gMv1Q"/>
+                    <styles xmi:type="notation:FilteringStyle" xmi:id="_WJtj4oinEfCr5sd72gMv1Q"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_fsGOMIipEfCr5sd72gMv1Q" type="3012" element="_fKkOcIipEfCr5sd72gMv1Q">
+                    <children xmi:type="notation:Node" xmi:id="_fsHcUIipEfCr5sd72gMv1Q" type="5010">
+                      <layoutConstraint xmi:type="notation:Location" xmi:id="_fsHcUYipEfCr5sd72gMv1Q" x="27"/>
+                    </children>
+                    <children xmi:type="notation:Node" xmi:id="_fseBoIipEfCr5sd72gMv1Q" type="3005" element="_fK6MsIipEfCr5sd72gMv1Q">
+                      <styles xmi:type="notation:ShapeStyle" xmi:id="_fseBoYipEfCr5sd72gMv1Q" fontName="Segoe UI"/>
+                      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_fseBooipEfCr5sd72gMv1Q"/>
+                    </children>
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_fsGOMYipEfCr5sd72gMv1Q" fontName="Segoe UI"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_fsGOMoipEfCr5sd72gMv1Q" y="294" width="26" height="26"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_WJsVwYinEfCr5sd72gMv1Q" fontName="Segoe UI"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_WJsVwoinEfCr5sd72gMv1Q" x="23" y="20" width="500" height="304"/>
+                </children>
+                <styles xmi:type="notation:SortingStyle" xmi:id="_Bxsh4oinEfCr5sd72gMv1Q"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="_Bxsh44inEfCr5sd72gMv1Q"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_Bxr60YinEfCr5sd72gMv1Q" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Bxr60oinEfCr5sd72gMv1Q" x="548" y="20" width="541" height="374"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_LNk7kIipEfCr5sd72gMv1Q" type="3008" element="_K2U5MIipEfCr5sd72gMv1Q">
+              <children xmi:type="notation:Node" xmi:id="_LNmJsIipEfCr5sd72gMv1Q" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="_LNmJsYipEfCr5sd72gMv1Q" type="7002">
+                <styles xmi:type="notation:SortingStyle" xmi:id="_LNmJsoipEfCr5sd72gMv1Q"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="_LNmJs4ipEfCr5sd72gMv1Q"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_y1A_0IipEfCr5sd72gMv1Q" type="3012" element="_yXYBkIipEfCr5sd72gMv1Q">
+                <children xmi:type="notation:Node" xmi:id="_y1Bm4IipEfCr5sd72gMv1Q" type="5010">
+                  <layoutConstraint xmi:type="notation:Location" xmi:id="_y1Bm4YipEfCr5sd72gMv1Q" x="-1" y="6"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_y1e54IipEfCr5sd72gMv1Q" type="3005" element="_yXYBkYipEfCr5sd72gMv1Q">
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_y1e54YipEfCr5sd72gMv1Q" fontName="Segoe UI"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_y1e54oipEfCr5sd72gMv1Q"/>
+                </children>
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_y1A_0YipEfCr5sd72gMv1Q" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_y1A_0oipEfCr5sd72gMv1Q" x="105" y="-18" width="26" height="26"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_LNk7kYipEfCr5sd72gMv1Q" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_LNk7koipEfCr5sd72gMv1Q" x="219" y="405" width="223" height="71"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_c0cTVYijEfCr5sd72gMv1Q"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_c0cTVoijEfCr5sd72gMv1Q"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_c0cTUYijEfCr5sd72gMv1Q" fontName="Segoe UI" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_c0cTUoijEfCr5sd72gMv1Q" x="476" y="112" width="1108" height="590"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_u4oRgIijEfCr5sd72gMv1Q" type="2001" element="_u3j6goijEfCr5sd72gMv1Q">
+          <children xmi:type="notation:Node" xmi:id="_u4oRg4ijEfCr5sd72gMv1Q" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_u4oRhIijEfCr5sd72gMv1Q" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_u4oRhYijEfCr5sd72gMv1Q" type="3013" element="_u3j6g4ijEfCr5sd72gMv1Q">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_u4oRhoijEfCr5sd72gMv1Q" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_u4oRh4ijEfCr5sd72gMv1Q"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_u4oRgYijEfCr5sd72gMv1Q" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_u4oRgoijEfCr5sd72gMv1Q" x="840" y="21" width="80" height="80"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_41OyoIilEfCr5sd72gMv1Q" type="2002" element="_4fyuIIilEfCr5sd72gMv1Q">
+          <children xmi:type="notation:Node" xmi:id="_41Oyo4ilEfCr5sd72gMv1Q" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_41PZsIilEfCr5sd72gMv1Q" type="7001">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_41PZsYilEfCr5sd72gMv1Q"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_41PZsoilEfCr5sd72gMv1Q"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_GBFv8IimEfCr5sd72gMv1Q" type="3012" element="_FwQeoIimEfCr5sd72gMv1Q">
+            <children xmi:type="notation:Node" xmi:id="_GBFv84imEfCr5sd72gMv1Q" type="5010">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_GBFv9IimEfCr5sd72gMv1Q" x="-91" y="2"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_GCjIgIimEfCr5sd72gMv1Q" type="3005" element="_FwnD8IimEfCr5sd72gMv1Q">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_GCjIgYimEfCr5sd72gMv1Q" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_GCjIgoimEfCr5sd72gMv1Q"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_GBFv8YimEfCr5sd72gMv1Q" fontName="Segoe UI" fontHeight="8"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_GBFv8oimEfCr5sd72gMv1Q" x="290" y="98" width="26" height="25"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_41OyoYilEfCr5sd72gMv1Q" fontName="Segoe UI" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_41OyooilEfCr5sd72gMv1Q" x="112" y="343" width="300" height="200"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="__taycIilEfCr5sd72gMv1Q" type="2001" element="__j1_sIilEfCr5sd72gMv1Q">
+          <children xmi:type="notation:Node" xmi:id="__tbZgIilEfCr5sd72gMv1Q" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="__tbZgYilEfCr5sd72gMv1Q" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="__tcAkIilEfCr5sd72gMv1Q" type="3013" element="__j1_sYilEfCr5sd72gMv1Q">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="__tcnoIilEfCr5sd72gMv1Q" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__tcnoYilEfCr5sd72gMv1Q"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="__taycYilEfCr5sd72gMv1Q" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="__taycoilEfCr5sd72gMv1Q" y="309" width="80" height="80"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_JDn3YIinEfCr5sd72gMv1Q" type="2001" element="_I49fhIinEfCr5sd72gMv1Q">
+          <children xmi:type="notation:Node" xmi:id="_JDpFgIinEfCr5sd72gMv1Q" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_JDpFgYinEfCr5sd72gMv1Q" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_JDqToIinEfCr5sd72gMv1Q" type="3013" element="_I4-GkIinEfCr5sd72gMv1Q">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_JDqToYinEfCr5sd72gMv1Q" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JDqTooinEfCr5sd72gMv1Q"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_JDn3YYinEfCr5sd72gMv1Q" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JDn3YoinEfCr5sd72gMv1Q" x="1337" y="14" width="80" height="80"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_l-9I0IioEfCr5sd72gMv1Q" type="2001" element="_l5GYdIioEfCr5sd72gMv1Q">
+          <children xmi:type="notation:Node" xmi:id="_l-9v4IioEfCr5sd72gMv1Q" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_l-9v4YioEfCr5sd72gMv1Q" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_l--W8IioEfCr5sd72gMv1Q" type="3013" element="_l5GYdYioEfCr5sd72gMv1Q">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_l--W8YioEfCr5sd72gMv1Q" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_l--W8oioEfCr5sd72gMv1Q"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_l-9I0YioEfCr5sd72gMv1Q" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_l-9I0oioEfCr5sd72gMv1Q" x="1533" y="210" width="80" height="80"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_xvXb0IioEfCr5sd72gMv1Q" type="2001" element="_xq5Lg4ioEfCr5sd72gMv1Q">
+          <children xmi:type="notation:Node" xmi:id="_xvYC4oioEfCr5sd72gMv1Q" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_xvYC44ioEfCr5sd72gMv1Q" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_xvZRAIioEfCr5sd72gMv1Q" type="3013" element="_xq5LhIioEfCr5sd72gMv1Q">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_xvZRAYioEfCr5sd72gMv1Q" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_xvZRAoioEfCr5sd72gMv1Q"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_xvYC4IioEfCr5sd72gMv1Q" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_xvYC4YioEfCr5sd72gMv1Q" x="1554" y="371" width="80" height="80"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_YKKt0IipEfCr5sd72gMv1Q" type="2001" element="_YEotkoipEfCr5sd72gMv1Q">
+          <children xmi:type="notation:Node" xmi:id="_YKLU4IipEfCr5sd72gMv1Q" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_YKLU4YipEfCr5sd72gMv1Q" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_YKL78IipEfCr5sd72gMv1Q" type="3013" element="_YEotk4ipEfCr5sd72gMv1Q">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_YKL78YipEfCr5sd72gMv1Q" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YKL78oipEfCr5sd72gMv1Q"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_YKKt0YipEfCr5sd72gMv1Q" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YKKt0oipEfCr5sd72gMv1Q" x="539" y="560" width="80" height="80"/>
+        </children>
+        <styles xmi:type="notation:DiagramStyle" xmi:id="_Qs3dgoijEfCr5sd72gMv1Q"/>
+        <edges xmi:type="notation:Edge" xmi:id="_YiIJkIijEfCr5sd72gMv1Q" type="4001" element="_YhvvEIijEfCr5sd72gMv1Q" source="_URs2MIijEfCr5sd72gMv1Q" target="_YiDREIijEfCr5sd72gMv1Q">
+          <children xmi:type="notation:Node" xmi:id="_YiIwoIijEfCr5sd72gMv1Q" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YiIwoYijEfCr5sd72gMv1Q" x="13" y="-6"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_YiKl0IijEfCr5sd72gMv1Q" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YiKl0YijEfCr5sd72gMv1Q" x="-5" y="2"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_YiKl0oijEfCr5sd72gMv1Q" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YiKl04ijEfCr5sd72gMv1Q" x="-6" y="3"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_YiIJkYijEfCr5sd72gMv1Q"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_YiIJkoijEfCr5sd72gMv1Q" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_YiIJk4ijEfCr5sd72gMv1Q" points="[-8, -99, 3, 51]$[-9, -110, 2, 40]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_YiNCEIijEfCr5sd72gMv1Q" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_YiNCEYijEfCr5sd72gMv1Q" id="(0.5,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_u4oRiIijEfCr5sd72gMv1Q" type="4001" element="_u4nDYoijEfCr5sd72gMv1Q" source="_rAF5sIijEfCr5sd72gMv1Q" target="_u4oRgIijEfCr5sd72gMv1Q">
+          <children xmi:type="notation:Node" xmi:id="_u4o4kIijEfCr5sd72gMv1Q" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_u4o4kYijEfCr5sd72gMv1Q" x="10" y="-5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_u4o4koijEfCr5sd72gMv1Q" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_u4o4k4ijEfCr5sd72gMv1Q" x="-9" y="3"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_u4o4lIijEfCr5sd72gMv1Q" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_u4o4lYijEfCr5sd72gMv1Q" x="-8" y="5"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_u4oRiYijEfCr5sd72gMv1Q"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_u4oRioijEfCr5sd72gMv1Q" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_u4oRi4ijEfCr5sd72gMv1Q" points="[67, -137, -53, 107]$[100, -204, -20, 40]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_u4o4loijEfCr5sd72gMv1Q" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_u4o4l4ijEfCr5sd72gMv1Q" id="(0.5,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="__tdOsIilEfCr5sd72gMv1Q" type="4001" element="__tV58oilEfCr5sd72gMv1Q" source="_41OyoIilEfCr5sd72gMv1Q" target="__taycIilEfCr5sd72gMv1Q">
+          <children xmi:type="notation:Node" xmi:id="__tdOtIilEfCr5sd72gMv1Q" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__tdOtYilEfCr5sd72gMv1Q" x="5" y="7"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="__tdOtoilEfCr5sd72gMv1Q" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__tdOt4ilEfCr5sd72gMv1Q" x="-7" y="-6"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="__tec0IilEfCr5sd72gMv1Q" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__tec0YilEfCr5sd72gMv1Q" x="-4" y="-6"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="__tdOsYilEfCr5sd72gMv1Q"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="__tdOsoilEfCr5sd72gMv1Q" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="__tdOs4ilEfCr5sd72gMv1Q" points="[-149, -63, 72, 30]$[-181, -77, 40, 16]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="__tec0oilEfCr5sd72gMv1Q" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="__tec04ilEfCr5sd72gMv1Q" id="(0.5,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_cj_8MIimEfCr5sd72gMv1Q" type="4001" element="_cJ-5sIimEfCr5sd72gMv1Q" source="_GBFv8IimEfCr5sd72gMv1Q" target="_rAF5sIijEfCr5sd72gMv1Q">
+          <children xmi:type="notation:Node" xmi:id="_ckAjQIimEfCr5sd72gMv1Q" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ckAjQYimEfCr5sd72gMv1Q" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_ckBKUIimEfCr5sd72gMv1Q" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ckBKUYimEfCr5sd72gMv1Q" y="9"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_ckBKUoimEfCr5sd72gMv1Q" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ckBKU4imEfCr5sd72gMv1Q" x="1" y="9"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_cj_8MYimEfCr5sd72gMv1Q"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_cj_8MoimEfCr5sd72gMv1Q" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_cj_8M4imEfCr5sd72gMv1Q" points="[0, 0, -76, 70]$[76, -70, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ckCYcIimEfCr5sd72gMv1Q" id="(1.0,0.56)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ckCYcYimEfCr5sd72gMv1Q" id="(0.0,0.791970802919708)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_JDrhwIinEfCr5sd72gMv1Q" type="4001" element="_JDgiqIinEfCr5sd72gMv1Q" source="_Bxr60IinEfCr5sd72gMv1Q" target="_JDn3YIinEfCr5sd72gMv1Q">
+          <children xmi:type="notation:Node" xmi:id="_JDsI0IinEfCr5sd72gMv1Q" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JDsI0YinEfCr5sd72gMv1Q" x="10" y="-3"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_JDsv4IinEfCr5sd72gMv1Q" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JDsv4YinEfCr5sd72gMv1Q" x="-9" y="2"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_JDtW8IinEfCr5sd72gMv1Q" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JDtW8YinEfCr5sd72gMv1Q" x="-9" y="2"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_JDrhwYinEfCr5sd72gMv1Q"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_JDrhwoinEfCr5sd72gMv1Q" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_JDrhw4inEfCr5sd72gMv1Q" points="[38, -137, -33, 114]$[59, -211, -12, 40]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_JDt-AIinEfCr5sd72gMv1Q" id="(0.5123609394313967,0.3682795698924731)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_JDt-AYinEfCr5sd72gMv1Q" id="(0.5,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_l---AIioEfCr5sd72gMv1Q" type="4001" element="_l-7TooioEfCr5sd72gMv1Q" source="_gKMKUIinEfCr5sd72gMv1Q" target="_l-9I0IioEfCr5sd72gMv1Q">
+          <children xmi:type="notation:Node" xmi:id="_l---BIioEfCr5sd72gMv1Q" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_l---BYioEfCr5sd72gMv1Q" x="4" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_l---BoioEfCr5sd72gMv1Q" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_l---B4ioEfCr5sd72gMv1Q" x="-5" y="8"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_l-_lEIioEfCr5sd72gMv1Q" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_l-_lEYioEfCr5sd72gMv1Q" x="-4" y="8"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_l---AYioEfCr5sd72gMv1Q"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_l---AoioEfCr5sd72gMv1Q" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_l---A4ioEfCr5sd72gMv1Q" points="[176, -56, -95, 30]$[231, -74, -40, 12]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_l-_lEoioEfCr5sd72gMv1Q" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_l-_lE4ioEfCr5sd72gMv1Q" id="(0.5,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_xvZ4EIioEfCr5sd72gMv1Q" type="4001" element="_xvUYhIioEfCr5sd72gMv1Q" source="_xXb5cIinEfCr5sd72gMv1Q" target="_xvXb0IioEfCr5sd72gMv1Q">
+          <children xmi:type="notation:Node" xmi:id="_xvafIIioEfCr5sd72gMv1Q" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_xvafIYioEfCr5sd72gMv1Q" x="-2" y="-11"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_xvafIoioEfCr5sd72gMv1Q" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_xvafI4ioEfCr5sd72gMv1Q" x="2" y="9"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_xvafJIioEfCr5sd72gMv1Q" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_xvafJYioEfCr5sd72gMv1Q" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_xvZ4EYioEfCr5sd72gMv1Q"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_xvZ4EoioEfCr5sd72gMv1Q" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_xvZ4E4ioEfCr5sd72gMv1Q" points="[225, -41, -60, 10]$[245, -44, -40, 7]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_xvafJoioEfCr5sd72gMv1Q" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_xvafJ4ioEfCr5sd72gMv1Q" id="(0.5,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_YKMjAIipEfCr5sd72gMv1Q" type="4001" element="_YKIRkIipEfCr5sd72gMv1Q" source="_LNk7kIipEfCr5sd72gMv1Q" target="_YKKt0IipEfCr5sd72gMv1Q">
+          <children xmi:type="notation:Node" xmi:id="_YKMjBIipEfCr5sd72gMv1Q" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YKMjBYipEfCr5sd72gMv1Q" x="2" y="11"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_YKMjBoipEfCr5sd72gMv1Q" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YKMjB4ipEfCr5sd72gMv1Q" x="-1" y="-9"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_YKMjCIipEfCr5sd72gMv1Q" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YKMjCYipEfCr5sd72gMv1Q" x="-1" y="-10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_YKMjAYipEfCr5sd72gMv1Q"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_YKMjAoipEfCr5sd72gMv1Q" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_YKMjA4ipEfCr5sd72gMv1Q" points="[-6, 14, 121, 0]$[-87, 14, 40, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_YKNKEIipEfCr5sd72gMv1Q" id="(0.026905829596412557,0.4647887323943662)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_YKNKEYipEfCr5sd72gMv1Q" id="(0.5,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_pp7wUIipEfCr5sd72gMv1Q" type="4001" element="_pKxIFIipEfCr5sd72gMv1Q" source="_fsGOMIipEfCr5sd72gMv1Q" target="_LNk7kIipEfCr5sd72gMv1Q">
+          <children xmi:type="notation:Node" xmi:id="_pp8XYIipEfCr5sd72gMv1Q" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_pp8XYYipEfCr5sd72gMv1Q" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_pp8XYoipEfCr5sd72gMv1Q" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_pp8XY4ipEfCr5sd72gMv1Q" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_pp8XZIipEfCr5sd72gMv1Q" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_pp8XZYipEfCr5sd72gMv1Q" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_pp7wUYipEfCr5sd72gMv1Q"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_pp7wUoipEfCr5sd72gMv1Q" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_pp7wU4ipEfCr5sd72gMv1Q" points="[0, 0, 134, -64]$[-134, 64, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_pp8-cIipEfCr5sd72gMv1Q" id="(0.0,0.6153846153846154)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_pp8-cYipEfCr5sd72gMv1Q" id="(1.0,0.5070422535211268)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_4sV_kIipEfCr5sd72gMv1Q" type="4001" element="_4MZ7RIipEfCr5sd72gMv1Q" source="_y1A_0IipEfCr5sd72gMv1Q" target="_rAF5sIijEfCr5sd72gMv1Q">
+          <children xmi:type="notation:Node" xmi:id="_4sWmoIipEfCr5sd72gMv1Q" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4sWmoYipEfCr5sd72gMv1Q" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_4sWmooipEfCr5sd72gMv1Q" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4sWmo4ipEfCr5sd72gMv1Q" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_4sWmpIipEfCr5sd72gMv1Q" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4sWmpYipEfCr5sd72gMv1Q" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_4sV_kYipEfCr5sd72gMv1Q"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_4sV_koipEfCr5sd72gMv1Q" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_4sV_k4ipEfCr5sd72gMv1Q" points="[0, 0, 28, 93]$[-28, -93, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_4sXNsIipEfCr5sd72gMv1Q" id="(0.2692307692307692,0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_4sXNsYipEfCr5sd72gMv1Q" id="(0.546875,1.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_UIi2AIiqEfCr5sd72gMv1Q" type="4001" element="_TuKAHIiqEfCr5sd72gMv1Q" source="_Je-PQIiqEfCr5sd72gMv1Q" target="_Bxr60IinEfCr5sd72gMv1Q">
+          <children xmi:type="notation:Node" xmi:id="_UIjdEIiqEfCr5sd72gMv1Q" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UIjdEYiqEfCr5sd72gMv1Q" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_UIjdEoiqEfCr5sd72gMv1Q" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UIjdE4iqEfCr5sd72gMv1Q" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_UIjdFIiqEfCr5sd72gMv1Q" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UIjdFYiqEfCr5sd72gMv1Q" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_UIi2AYiqEfCr5sd72gMv1Q"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_UIi2AoiqEfCr5sd72gMv1Q" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UIi2A4iqEfCr5sd72gMv1Q" points="[0, 0, -121, -34]$[121, 34, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_UIjdFoiqEfCr5sd72gMv1Q" id="(1.0,0.32)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_UIjdF4iqEfCr5sd72gMv1Q" id="(0.0,0.8279569892473119)"/>
+        </edges>
+      </data>
+    </ownedAnnotationEntries>
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_Q2U7gIijEfCr5sd72gMv1Q" source="DANNOTATION_CUSTOMIZATION_KEY">
+      <data xmi:type="diagram:ComputedStyleDescriptionRegistry" uid="_Q2VikIijEfCr5sd72gMv1Q"/>
+    </ownedAnnotationEntries>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_UOUyEIijEfCr5sd72gMv1Q" name="[XOR] «ViewContainer» Home" tooltipText="ViewContainer Home" outgoingEdges="_YhvvEIijEfCr5sd72gMv1Q" width="30" height="20">
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_UOd8AIijEfCr5sd72gMv1Q" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_YgiOIIijEfCr5sd72gMv1Q" name="/" incomingEdges="_YhvvEIijEfCr5sd72gMv1Q" width="8" height="8" resizeKind="NSEW">
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Note" uid="_Ygl4gIijEfCr5sd72gMv1Q" labelSize="9" showIcon="false" borderColor="209,209,209" labelPosition="node" color="255,245,181">
+        <description xmi:type="style:NoteDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_u3j6goijEfCr5sd72gMv1Q" name="/account" incomingEdges="_u4nDYoijEfCr5sd72gMv1Q" width="8" height="8" resizeKind="NSEW">
+      <target xmi:type="core:Annotation" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.0/@annotations.0"/>
+      <semanticElements xmi:type="core:Annotation" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.0/@annotations.0"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Note" uid="_u3j6g4ijEfCr5sd72gMv1Q" labelSize="9" showIcon="false" borderColor="209,209,209" labelPosition="node" color="255,245,181">
+        <description xmi:type="style:NoteDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_I49fhIinEfCr5sd72gMv1Q" name="/account/tambah" incomingEdges="_JDgiqIinEfCr5sd72gMv1Q" width="8" height="8" resizeKind="NSEW">
+      <target xmi:type="core:Annotation" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.1/@annotations.0"/>
+      <semanticElements xmi:type="core:Annotation" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.1/@annotations.0"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Note" uid="_I4-GkIinEfCr5sd72gMv1Q" labelSize="9" showIcon="false" borderColor="209,209,209" labelPosition="node" color="255,245,181">
+        <description xmi:type="style:NoteDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_l5GYdIioEfCr5sd72gMv1Q" name="Required" incomingEdges="_l-7TooioEfCr5sd72gMv1Q" width="8" height="8" resizeKind="NSEW">
+      <target xmi:type="core:Annotation" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.1/@viewElements.0/@viewComponentParts.0/@annotations.0"/>
+      <semanticElements xmi:type="core:Annotation" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.1/@viewElements.0/@viewComponentParts.0/@annotations.0"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Note" uid="_l5GYdYioEfCr5sd72gMv1Q" labelSize="9" showIcon="false" borderColor="209,209,209" labelPosition="node" color="255,245,181">
+        <description xmi:type="style:NoteDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_xq5Lg4ioEfCr5sd72gMv1Q" name="Required" incomingEdges="_xvUYhIioEfCr5sd72gMv1Q" width="8" height="8" resizeKind="NSEW">
+      <target xmi:type="core:Annotation" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.1/@viewElements.0/@viewComponentParts.1/@annotations.0"/>
+      <semanticElements xmi:type="core:Annotation" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.1/@viewElements.0/@viewComponentParts.1/@annotations.0"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Note" uid="_xq5LhIioEfCr5sd72gMv1Q" labelSize="9" showIcon="false" borderColor="209,209,209" labelPosition="node" color="255,245,181">
+        <description xmi:type="style:NoteDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_YEotkoipEfCr5sd72gMv1Q" name="POST" incomingEdges="_YKIRkIipEfCr5sd72gMv1Q" width="8" height="8" resizeKind="NSEW">
+      <target xmi:type="core:Annotation" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@actions.0/@annotations.0"/>
+      <semanticElements xmi:type="core:Annotation" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@actions.0/@annotations.0"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Note" uid="_YEotk4ipEfCr5sd72gMv1Q" labelSize="9" showIcon="false" borderColor="209,209,209" labelPosition="node" color="255,245,181">
+        <description xmi:type="style:NoteDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="__j1_sIilEfCr5sd72gMv1Q" name="BankAccount" incomingEdges="__tV58oilEfCr5sd72gMv1Q" width="8" height="8" resizeKind="NSEW">
+      <target xmi:type="core:Annotation" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.2/@annotations.0"/>
+      <semanticElements xmi:type="core:Annotation" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.2/@annotations.0"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Note" uid="__j1_sYilEfCr5sd72gMv1Q" labelSize="9" showIcon="false" borderColor="209,209,209" labelPosition="node" color="255,245,181">
+        <description xmi:type="style:NoteDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_YhvvEIijEfCr5sd72gMv1Q" sourceNode="_UOUyEIijEfCr5sd72gMv1Q" targetNode="_YgiOIIijEfCr5sd72gMv1Q">
+      <target xmi:type="core:ViewContainer" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_YhyyYIijEfCr5sd72gMv1Q" targetArrow="NoDecoration" strokeColor="209,209,209">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@edgeMappings[name='FromObjectToAnnotation']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_YhyyYYijEfCr5sd72gMv1Q"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@edgeMappings[name='FromObjectToAnnotation']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_cyPT4IijEfCr5sd72gMv1Q" name="[XOR] «ViewContainer» BankAccount" tooltipText="ViewContainer BankAccount" width="30" height="20">
+      <target xmi:type="core:ViewContainer" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1"/>
+      <semanticElements xmi:type="core:ViewContainer" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_cyP68IijEfCr5sd72gMv1Q" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']"/>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_q9128IijEfCr5sd72gMv1Q" name=" «ViewContainer» Table Account Page" tooltipText="ViewContainer Table Account Page" outgoingEdges="_u4nDYoijEfCr5sd72gMv1Q" incomingEdges="_cJ-5sIimEfCr5sd72gMv1Q _4MZ7RIipEfCr5sd72gMv1Q" width="30" height="20">
+        <target xmi:type="core:ViewContainer" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.0"/>
+        <semanticElements xmi:type="core:ViewContainer" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.0"/>
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_I94UYIiqEfCr5sd72gMv1Q" name="Add Account" outgoingEdges="_TuKAHIiqEfCr5sd72gMv1Q" width="-1" height="-1" resizeKind="NSEW">
+          <target xmi:type="core:ViewElementEvent" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.0/@viewElementEvents.0"/>
+          <semanticElements xmi:type="core:ViewElementEvent" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.0/@viewElementEvents.0"/>
+          <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+          <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+          <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_I-PgwIiqEfCr5sd72gMv1Q" showIcon="false" workspacePath="/IFMLEditorDesign/img/components/ViewElementEvent.png">
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@borderedNodeMappings[name='ViewElementEvent']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@borderedNodeMappings[name='ViewElementEvent']"/>
+        </ownedBorderedNodes>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_q9128YijEfCr5sd72gMv1Q" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ContainerMappingImport" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='SubViewContainer']"/>
+        <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_xh7PAIijEfCr5sd72gMv1Q" name="«List»  Table Account" tooltipText="List Table Account" width="25" height="12">
+          <target xmi:type="ext:List" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.0/@viewElements.0"/>
+          <semanticElements xmi:type="ext:List" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.0/@viewElements.0"/>
+          <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+          <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+          <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+          <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_xh7PAYijEfCr5sd72gMv1Q" labelSize="9" showIcon="false" borderSize="1" borderSizeComputationExpression="1" borderColor="209,209,209" backgroundColor="209,209,209">
+            <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']"/>
+          <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_9-PlwIijEfCr5sd72gMv1Q" name="«DataBinding»  List Account" tooltipText="DataBinding List Account" width="20" height="3">
+            <target xmi:type="core:DataBinding" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.0/@viewElements.0/@viewComponentParts.0"/>
+            <semanticElements xmi:type="core:DataBinding" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.0/@viewElements.0/@viewComponentParts.0"/>
+            <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+            <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+            <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+            <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_9-Qz4IijEfCr5sd72gMv1Q" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+              <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']/@style"/>
+            </ownedStyle>
+            <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']"/>
+            <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_cqcNUIikEfCr5sd72gMv1Q" name="«VisualizationAttribute»  Id Account: Integer" tooltipText="VisualizationAttribute Id Account" width="20" height="4">
+              <target xmi:type="core:VisualizationAttribute" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.0/@viewElements.0/@viewComponentParts.0/@subViewComponentParts.0"/>
+              <semanticElements xmi:type="core:VisualizationAttribute" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.0/@viewElements.0/@viewComponentParts.0/@subViewComponentParts.0"/>
+              <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+              <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+              <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+              <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_cqjiEIikEfCr5sd72gMv1Q" labelSize="9" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+                <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']/@conditionnalStyles.0/@style"/>
+              </ownedStyle>
+              <actualMapping xmi:type="description_1:ContainerMappingImport" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']/@subContainerMappings[name='SubViewComponentPart']"/>
+            </ownedDiagramElements>
+            <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_mg58IYikEfCr5sd72gMv1Q" name="«VisualizationAttribute»  Balance: Integer" tooltipText="VisualizationAttribute Balance" width="20" height="4">
+              <target xmi:type="core:VisualizationAttribute" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.0/@viewElements.0/@viewComponentParts.0/@subViewComponentParts.1"/>
+              <semanticElements xmi:type="core:VisualizationAttribute" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.0/@viewElements.0/@viewComponentParts.0/@subViewComponentParts.1"/>
+              <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+              <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+              <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+              <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_mg7KQIikEfCr5sd72gMv1Q" labelSize="9" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+                <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']/@conditionnalStyles.0/@style"/>
+              </ownedStyle>
+              <actualMapping xmi:type="description_1:ContainerMappingImport" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']/@subContainerMappings[name='SubViewComponentPart']"/>
+            </ownedDiagramElements>
+          </ownedDiagramElements>
+        </ownedDiagramElements>
+      </ownedDiagramElements>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_Bd8fcIinEfCr5sd72gMv1Q" name=" «ViewContainer» Tambah Account Page" tooltipText="ViewContainer Tambah Account Page" outgoingEdges="_JDgiqIinEfCr5sd72gMv1Q" incomingEdges="_TuKAHIiqEfCr5sd72gMv1Q" width="30" height="20">
+        <target xmi:type="core:ViewContainer" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.1"/>
+        <semanticElements xmi:type="core:ViewContainer" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.1"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_Bd8fcYinEfCr5sd72gMv1Q" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ContainerMappingImport" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='SubViewContainer']"/>
+        <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_VmRfoIinEfCr5sd72gMv1Q" name="«Form»  Tambah Account" tooltipText="Form Tambah Account" width="25" height="12">
+          <target xmi:type="ext:Form" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.1/@viewElements.0"/>
+          <semanticElements xmi:type="ext:Form" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.1/@viewElements.0"/>
+          <ownedBorderedNodes xmi:type="diagram:DNode" uid="_fKkOcIipEfCr5sd72gMv1Q" name="Kirim" outgoingEdges="_pKxIFIipEfCr5sd72gMv1Q" width="-1" height="-1" resizeKind="NSEW">
+            <target xmi:type="ext:OnSubmitEvent" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.1/@viewElements.0/@viewElementEvents.0"/>
+            <semanticElements xmi:type="ext:OnSubmitEvent" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.1/@viewElements.0/@viewElementEvents.0"/>
+            <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+            <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+            <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+            <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_fK6MsIipEfCr5sd72gMv1Q" labelSize="9" showIcon="false" workspacePath="/IFMLEditorDesign/img/components/OnSubmitEvent.png">
+              <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@borderedNodeMappings[name='ViewElementEvent']/@conditionnalStyles.1/@style"/>
+            </ownedStyle>
+            <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@borderedNodeMappings[name='ViewElementEvent']"/>
+          </ownedBorderedNodes>
+          <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+          <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+          <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+          <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_VmSGsIinEfCr5sd72gMv1Q" labelSize="9" showIcon="false" borderSize="1" borderSizeComputationExpression="1" borderColor="209,209,209" backgroundColor="209,209,209">
+            <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']"/>
+          <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_fC1gsIinEfCr5sd72gMv1Q" name="«SimpleField»  Id Account: Integer" tooltipText="SimpleField Id Account" outgoingEdges="_l-7TooioEfCr5sd72gMv1Q" width="20" height="3">
+            <target xmi:type="ext:SimpleField" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.1/@viewElements.0/@viewComponentParts.0"/>
+            <semanticElements xmi:type="ext:SimpleField" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.1/@viewElements.0/@viewComponentParts.0"/>
+            <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+            <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+            <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+            <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_fC4kAIinEfCr5sd72gMv1Q" labelSize="9" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+              <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']/@conditionnalStyles.1/@style"/>
+            </ownedStyle>
+            <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']"/>
+            <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_e9XVYIioEfCr5sd72gMv1Q" name="«IFMLSlot»  id_account: Invalid Type" tooltipText="IFMLSlot id_account" width="20" height="3">
+              <target xmi:type="ext:IFMLSlot" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.1/@viewElements.0/@viewComponentParts.0/@subViewComponentParts.0"/>
+              <semanticElements xmi:type="ext:IFMLSlot" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.1/@viewElements.0/@viewComponentParts.0/@subViewComponentParts.0"/>
+              <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+              <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+              <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+              <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_e9XVYYioEfCr5sd72gMv1Q" labelSize="9" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+                <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']/@conditionnalStyles.1/@style"/>
+              </ownedStyle>
+              <actualMapping xmi:type="description_1:ContainerMappingImport" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']/@subContainerMappings[name='SubViewComponentPart']"/>
+            </ownedDiagramElements>
+          </ownedDiagramElements>
+          <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_xE7NIIinEfCr5sd72gMv1Q" name="«SimpleField»  Balance: Integer" tooltipText="SimpleField Balance" outgoingEdges="_xvUYhIioEfCr5sd72gMv1Q" width="20" height="3">
+            <target xmi:type="ext:SimpleField" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.1/@viewElements.0/@viewComponentParts.1"/>
+            <semanticElements xmi:type="ext:SimpleField" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.1/@viewElements.0/@viewComponentParts.1"/>
+            <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+            <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+            <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+            <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_xE70MIinEfCr5sd72gMv1Q" labelSize="9" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+              <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']/@conditionnalStyles.1/@style"/>
+            </ownedStyle>
+            <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']"/>
+            <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_tU5boIioEfCr5sd72gMv1Q" name="«IFMLSlot»  balance: Invalid Type" tooltipText="IFMLSlot balance" width="20" height="3">
+              <target xmi:type="ext:IFMLSlot" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.1/@viewElements.0/@viewComponentParts.1/@subViewComponentParts.0"/>
+              <semanticElements xmi:type="ext:IFMLSlot" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.1/@viewElements.0/@viewComponentParts.1/@subViewComponentParts.0"/>
+              <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+              <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+              <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+              <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_tU5boYioEfCr5sd72gMv1Q" labelSize="9" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+                <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']/@conditionnalStyles.1/@style"/>
+              </ownedStyle>
+              <actualMapping xmi:type="description_1:ContainerMappingImport" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']/@subContainerMappings[name='SubViewComponentPart']"/>
+            </ownedDiagramElements>
+          </ownedDiagramElements>
+        </ownedDiagramElements>
+      </ownedDiagramElements>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_K2U5MIipEfCr5sd72gMv1Q" name="«Action» Save Account" tooltipText="IFMLAction Save Account" outgoingEdges="_YKIRkIipEfCr5sd72gMv1Q" incomingEdges="_pKxIFIipEfCr5sd72gMv1Q">
+        <target xmi:type="core:IFMLAction" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@actions.0"/>
+        <semanticElements xmi:type="core:IFMLAction" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@actions.0"/>
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_yXYBkIipEfCr5sd72gMv1Q" outgoingEdges="_4MZ7RIipEfCr5sd72gMv1Q" width="-1" height="-1" resizeKind="NSEW">
+          <target xmi:type="core:ActionEvent" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@actions.0/@actionEvents.0"/>
+          <semanticElements xmi:type="core:ActionEvent" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@actions.0/@actionEvents.0"/>
+          <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+          <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+          <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_yXYBkYipEfCr5sd72gMv1Q" labelSize="9" showIcon="false" labelAlignment="LEFT" workspacePath="/IFMLEditorDesign/img/components/ActionEvent.png">
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='Action']/@borderedNodeMappings[name='ActionEvent']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='Action']/@borderedNodeMappings[name='ActionEvent']"/>
+        </ownedBorderedNodes>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_K2WHUIipEfCr5sd72gMv1Q" labelSize="9" showIcon="false" labelPosition="node" workspacePath="/IFMLEditorDesign/img/components/Action.png">
+          <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='Action']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ContainerMappingImport" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='Action_ViewContainer']"/>
+      </ownedDiagramElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_u4nDYoijEfCr5sd72gMv1Q" sourceNode="_q9128IijEfCr5sd72gMv1Q" targetNode="_u3j6goijEfCr5sd72gMv1Q">
+      <target xmi:type="core:ViewContainer" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_u4nDY4ijEfCr5sd72gMv1Q" targetArrow="NoDecoration" strokeColor="209,209,209">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@edgeMappings[name='FromObjectToAnnotation']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_u4nDZIijEfCr5sd72gMv1Q"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@edgeMappings[name='FromObjectToAnnotation']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_4fyuIIilEfCr5sd72gMv1Q" name=" «IFMLMenu» BankAccount" tooltipText="IFMLMenu BankAccount" outgoingEdges="__tV58oilEfCr5sd72gMv1Q" width="30" height="20">
+      <target xmi:type="ext:IFMLMenu" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.2"/>
+      <semanticElements xmi:type="ext:IFMLMenu" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.2"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_FwQeoIimEfCr5sd72gMv1Q" name="BankAccount" outgoingEdges="_cJ-5sIimEfCr5sd72gMv1Q" width="-1" height="-1" resizeKind="NSEW">
+        <target xmi:type="core:ViewElementEvent" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.2/@viewElementEvents.0"/>
+        <semanticElements xmi:type="core:ViewElementEvent" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.2/@viewElementEvents.0"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_FwnD8IimEfCr5sd72gMv1Q" showIcon="false" workspacePath="/IFMLEditorDesign/img/components/ViewElementEvent.png">
+          <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@borderedNodeMappings[name='ViewElementEvent']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@borderedNodeMappings[name='ViewElementEvent']"/>
+      </ownedBorderedNodes>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_4fzVMIilEfCr5sd72gMv1Q" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="__tV58oilEfCr5sd72gMv1Q" sourceNode="_4fyuIIilEfCr5sd72gMv1Q" targetNode="__j1_sIilEfCr5sd72gMv1Q">
+      <target xmi:type="ext:IFMLMenu" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.2"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="__tWhAIilEfCr5sd72gMv1Q" targetArrow="NoDecoration" strokeColor="209,209,209">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@edgeMappings[name='FromObjectToAnnotation']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="__tWhAYilEfCr5sd72gMv1Q"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@edgeMappings[name='FromObjectToAnnotation']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_cJ-5sIimEfCr5sd72gMv1Q" sourceNode="_FwQeoIimEfCr5sd72gMv1Q" targetNode="_q9128IijEfCr5sd72gMv1Q">
+      <target xmi:type="core:NavigationFlow" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.2/@viewElementEvents.0/@outInteractionFlows.0"/>
+      <semanticElements xmi:type="core:NavigationFlow" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.2/@viewElementEvents.0/@outInteractionFlows.0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_cJ-5sYimEfCr5sd72gMv1Q">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@edgeMappings[name='NavigationFlow']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_cJ-5soimEfCr5sd72gMv1Q"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@edgeMappings[name='NavigationFlow']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_JDgiqIinEfCr5sd72gMv1Q" sourceNode="_Bd8fcIinEfCr5sd72gMv1Q" targetNode="_I49fhIinEfCr5sd72gMv1Q">
+      <target xmi:type="core:ViewContainer" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.1"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_JDhJsIinEfCr5sd72gMv1Q" targetArrow="NoDecoration" strokeColor="209,209,209">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@edgeMappings[name='FromObjectToAnnotation']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_JDhJsYinEfCr5sd72gMv1Q"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@edgeMappings[name='FromObjectToAnnotation']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_l-7TooioEfCr5sd72gMv1Q" sourceNode="_fC1gsIinEfCr5sd72gMv1Q" targetNode="_l5GYdIioEfCr5sd72gMv1Q">
+      <target xmi:type="ext:SimpleField" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.1/@viewElements.0/@viewComponentParts.0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_l-7To4ioEfCr5sd72gMv1Q" targetArrow="NoDecoration" strokeColor="69,69,69">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@edgeMappings[name='FromObjectToAnnotation']/@conditionnalStyles.0/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_l-7TpIioEfCr5sd72gMv1Q"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@edgeMappings[name='FromObjectToAnnotation']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_xvUYhIioEfCr5sd72gMv1Q" sourceNode="_xE7NIIinEfCr5sd72gMv1Q" targetNode="_xq5Lg4ioEfCr5sd72gMv1Q">
+      <target xmi:type="ext:SimpleField" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.1/@viewElements.0/@viewComponentParts.1"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_xvUYhYioEfCr5sd72gMv1Q" targetArrow="NoDecoration" strokeColor="69,69,69">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@edgeMappings[name='FromObjectToAnnotation']/@conditionnalStyles.0/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_xvUYhoioEfCr5sd72gMv1Q"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@edgeMappings[name='FromObjectToAnnotation']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_YKIRkIipEfCr5sd72gMv1Q" sourceNode="_K2U5MIipEfCr5sd72gMv1Q" targetNode="_YEotkoipEfCr5sd72gMv1Q">
+      <target xmi:type="core:IFMLAction" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@actions.0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_YKIRkYipEfCr5sd72gMv1Q" targetArrow="NoDecoration" strokeColor="209,209,209">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@edgeMappings[name='FromObjectToAnnotation']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_YKIRkoipEfCr5sd72gMv1Q"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@edgeMappings[name='FromObjectToAnnotation']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_pKxIFIipEfCr5sd72gMv1Q" sourceNode="_fKkOcIipEfCr5sd72gMv1Q" targetNode="_K2U5MIipEfCr5sd72gMv1Q">
+      <target xmi:type="core:NavigationFlow" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.1/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0"/>
+      <semanticElements xmi:type="core:NavigationFlow" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.1/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_pKxIFYipEfCr5sd72gMv1Q">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@edgeMappings[name='NavigationFlow']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_pKxIFoipEfCr5sd72gMv1Q"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@edgeMappings[name='NavigationFlow']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_4MZ7RIipEfCr5sd72gMv1Q" sourceNode="_yXYBkIipEfCr5sd72gMv1Q" targetNode="_q9128IijEfCr5sd72gMv1Q">
+      <target xmi:type="core:NavigationFlow" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@actions.0/@actionEvents.0/@outInteractionFlows.0"/>
+      <semanticElements xmi:type="core:NavigationFlow" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@actions.0/@actionEvents.0/@outInteractionFlows.0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_4MZ7RYipEfCr5sd72gMv1Q">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@edgeMappings[name='NavigationFlow']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_4MZ7RoipEfCr5sd72gMv1Q"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@edgeMappings[name='NavigationFlow']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_TuKAHIiqEfCr5sd72gMv1Q" sourceNode="_I94UYIiqEfCr5sd72gMv1Q" targetNode="_Bd8fcIinEfCr5sd72gMv1Q">
+      <target xmi:type="core:NavigationFlow" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0"/>
+      <semanticElements xmi:type="core:NavigationFlow" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_TuKAHYiqEfCr5sd72gMv1Q">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@edgeMappings[name='NavigationFlow']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_TuKAHoiqEfCr5sd72gMv1Q"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@edgeMappings[name='NavigationFlow']"/>
+    </ownedDiagramElements>
+    <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']"/>
+    <filterVariableHistory xmi:type="diagram:FilterVariableHistory" uid="_QrlrIIijEfCr5sd72gMv1Q"/>
+    <activatedLayers xmi:type="description_1:Layer" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer"/>
+  </diagram:DSemanticDiagram>
+  <diagram:DSemanticDiagram uid="_wiX0EI4VEfCwZb9ARdrl2w">
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_wk9OAI4VEfCwZb9ARdrl2w" source="GMF_DIAGRAMS">
+      <data xmi:type="notation:Diagram" xmi:id="_wk9OAY4VEfCwZb9ARdrl2w" type="Sirius" element="_wiX0EI4VEfCwZb9ARdrl2w" measurementUnit="Pixel">
+        <children xmi:type="notation:Node" xmi:id="_JNtooJNJEfCvdeAx6k2ZUw" type="2002" element="_JKZ18JNJEfCvdeAx6k2ZUw">
+          <children xmi:type="notation:Node" xmi:id="_JNwE4JNJEfCvdeAx6k2ZUw" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_JNwr8JNJEfCvdeAx6k2ZUw" type="7001">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_JNwr8ZNJEfCvdeAx6k2ZUw"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_JNwr8pNJEfCvdeAx6k2ZUw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_JNtooZNJEfCvdeAx6k2ZUw" fontName="Segoe UI" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JNtoopNJEfCvdeAx6k2ZUw" x="154" y="196" width="423" height="408"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_N8fr8JNJEfCvdeAx6k2ZUw" type="2001" element="_N7e_UJNJEfCvdeAx6k2ZUw">
+          <children xmi:type="notation:Node" xmi:id="_N8gTAJNJEfCvdeAx6k2ZUw" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_N8gTAZNJEfCvdeAx6k2ZUw" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_N8g6EJNJEfCvdeAx6k2ZUw" type="3013" element="_N7ipsJNJEfCvdeAx6k2ZUw">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_N8g6EZNJEfCvdeAx6k2ZUw" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_N8g6EpNJEfCvdeAx6k2ZUw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_N8fr8ZNJEfCvdeAx6k2ZUw" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_N8fr8pNJEfCvdeAx6k2ZUw" x="273" y="14" width="80" height="80"/>
+        </children>
+        <styles xmi:type="notation:DiagramStyle" xmi:id="_wk9OAo4VEfCwZb9ARdrl2w"/>
+        <edges xmi:type="notation:Edge" xmi:id="_N8iIMJNJEfCvdeAx6k2ZUw" type="4001" element="_N8cBkJNJEfCvdeAx6k2ZUw" source="_JNtooJNJEfCvdeAx6k2ZUw" target="_N8fr8JNJEfCvdeAx6k2ZUw">
+          <children xmi:type="notation:Node" xmi:id="_N8ivQJNJEfCvdeAx6k2ZUw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_N8ivQZNJEfCvdeAx6k2ZUw" x="11" y="-3"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_N8lLgJNJEfCvdeAx6k2ZUw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_N8lLgZNJEfCvdeAx6k2ZUw" x="-9" y="1"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_N8lykJNJEfCvdeAx6k2ZUw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_N8lykZNJEfCvdeAx6k2ZUw" x="-9" y="3"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_N8iIMZNJEfCvdeAx6k2ZUw"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_N8iIMpNJEfCvdeAx6k2ZUw" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_N8iIM5NJEfCvdeAx6k2ZUw" points="[4, -99, -6, 142]$[8, -201, -2, 40]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_N8oO0JNJEfCvdeAx6k2ZUw" id="(0.3533988331368482,0.24310214375788144)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_N8oO0ZNJEfCvdeAx6k2ZUw" id="(0.5,0.5)"/>
+        </edges>
+      </data>
+    </ownedAnnotationEntries>
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_woMvR44VEfCwZb9ARdrl2w" source="DANNOTATION_CUSTOMIZATION_KEY">
+      <data xmi:type="diagram:ComputedStyleDescriptionRegistry" uid="_woMvSI4VEfCwZb9ARdrl2w"/>
+    </ownedAnnotationEntries>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_JKZ18JNJEfCvdeAx6k2ZUw" name="[XOR] «ViewContainer» Home" tooltipText="ViewContainer Home" outgoingEdges="_N8cBkJNJEfCvdeAx6k2ZUw" width="30" height="20">
+      <target xmi:type="core:ViewContainer" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.0"/>
+      <semanticElements xmi:type="core:ViewContainer" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.0"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_JKkOAJNJEfCvdeAx6k2ZUw" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_N7e_UJNJEfCvdeAx6k2ZUw" name="/" incomingEdges="_N8cBkJNJEfCvdeAx6k2ZUw" width="8" height="8" resizeKind="NSEW">
+      <target xmi:type="core:Annotation" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.0/@annotations.0"/>
+      <semanticElements xmi:type="core:Annotation" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.0/@annotations.0"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Note" uid="_N7ipsJNJEfCvdeAx6k2ZUw" labelSize="9" showIcon="false" borderColor="209,209,209" labelPosition="node" color="255,245,181">
+        <description xmi:type="style:NoteDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_N8cBkJNJEfCvdeAx6k2ZUw" sourceNode="_JKZ18JNJEfCvdeAx6k2ZUw" targetNode="_N7e_UJNJEfCvdeAx6k2ZUw">
+      <target xmi:type="core:ViewContainer" href="BankAccount.core#//@interactionFlowModel/@interactionFlowModelElements.0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_N8dPsJNJEfCvdeAx6k2ZUw" targetArrow="NoDecoration" strokeColor="209,209,209">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@edgeMappings[name='FromObjectToAnnotation']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_N8dPsZNJEfCvdeAx6k2ZUw"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@edgeMappings[name='FromObjectToAnnotation']"/>
+    </ownedDiagramElements>
+    <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']"/>
+    <filterVariableHistory xmi:type="diagram:FilterVariableHistory" uid="_wjenUI4VEfCwZb9ARdrl2w"/>
+    <activatedLayers xmi:type="description_1:Layer" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer"/>
+    <target xmi:type="core:IFMLModel" href="BankAccount.core#/"/>
+  </diagram:DSemanticDiagram>
+</xmi:XMI>
